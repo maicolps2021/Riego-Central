@@ -5,10 +5,14 @@ const directRoutes = {
   '/privacidad/': '/privacidad/index.html',
   '/terminos/': '/terminos/index.html',
   '/reclamos/': '/reclamos/index.html',
+  '/blog/': '/blog/index.html',
+  '/blog/cuando-revisar-sistema-riego/': '/blog/cuando-revisar-sistema-riego/index.html',
   '/en/': '/en/index.html',
   '/en/privacy/': '/en/privacy/index.html',
   '/en/terms/': '/en/terms/index.html',
   '/en/complaints/': '/en/complaints/index.html',
+  '/en/blog/': '/en/blog/index.html',
+  '/en/blog/when-to-inspect-irrigation-system/': '/en/blog/when-to-inspect-irrigation-system/index.html',
 } as const;
 
 export default defineConfig({
@@ -32,6 +36,10 @@ export default defineConfig({
       input: {
         main: new URL('./index.html', import.meta.url).pathname,
         en: new URL('./en/index.html', import.meta.url).pathname,
+        blog: new URL('./blog/index.html', import.meta.url).pathname,
+        blogArticle: new URL('./blog/cuando-revisar-sistema-riego/index.html', import.meta.url).pathname,
+        enBlog: new URL('./en/blog/index.html', import.meta.url).pathname,
+        enBlogArticle: new URL('./en/blog/when-to-inspect-irrigation-system/index.html', import.meta.url).pathname,
       },
     },
   },

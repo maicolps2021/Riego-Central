@@ -2,16 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://riegocentral.com/</loc>
-    <lastmod>2026-09-17</lastmod>
+    <lastmod>2026-09-18</lastmod>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/" />
   </url>
   <url>
     <loc>https://riegocentral.com/en/</loc>
-    <lastmod>2026-09-17</lastmod>
+    <lastmod>2026-09-18</lastmod>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/blog/</loc>
+    <lastmod>2026-09-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/blog/</loc>
+    <lastmod>2026-09-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/blog/cuando-revisar-sistema-riego/</loc>
+    <lastmod>2026-09-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/cuando-revisar-sistema-riego/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/when-to-inspect-irrigation-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/cuando-revisar-sistema-riego/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/blog/when-to-inspect-irrigation-system/</loc>
+    <lastmod>2026-09-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/cuando-revisar-sistema-riego/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/when-to-inspect-irrigation-system/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/cuando-revisar-sistema-riego/" />
   </url>
 </urlset>

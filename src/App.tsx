@@ -11,26 +11,51 @@ type TurnstileApi = {
 };
 type TurnstileWindow = Window & { turnstile?: TurnstileApi };
 
-const whatsappHrefs = {
-  es: 'https://wa.me/50686310650?text=Hola%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n.',
-  en: 'https://wa.me/50686310650?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote.',
+const whatsappMessages = {
+  es: {
+    general: 'Hola, estoy visitando Riego Central y quisiera más información sobre sus servicios.',
+    quote: 'Hola, vi la página de Riego Central y quisiera solicitar una cotización.',
+    project: 'Hola, tengo un proyecto relacionado con riego o agua y quisiera solicitar una cotización.',
+    contact: 'Hola, estoy en la sección de contacto de Riego Central y quisiera hacer una consulta.',
+    formError: 'Hola, intenté enviar el formulario de Riego Central y necesito ayuda con mi solicitud.',
+  },
+  en: {
+    general: 'Hello, I am visiting Riego Central and would like more information about your services.',
+    quote: 'Hello, I saw the Riego Central website and would like to request a quote.',
+    project: 'Hello, I have an irrigation or water-related project and would like to request a quote.',
+    contact: 'Hello, I am on the Riego Central contact section and would like to ask a question.',
+    formError: 'Hello, I tried to submit the Riego Central form and need help with my request.',
+  },
 } as const;
+
+function whatsappHref(message: string) {
+  return `https://wa.me/50686310650?text=${encodeURIComponent(message)}`;
+}
 const turnstileSiteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY;
 
+const serviceIconPaths: Record<string, string> = {
+  sprinkler: '/media/icons/service-aspersion.webp',
+  drop: '/media/icons/service-goteo.webp',
+  sensor: '/media/icons/service-controles-sensores.webp',
+  tools: '/media/icons/service-mantenimiento.webp',
+  pump: '/media/icons/service-tanques-bombeo.webp',
+  plumbing: '/media/icons/service-fontaneria.webp',
+};
+
 function ServiceIcon({ type }: { type: string }) {
-  const common = { viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.7, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, 'aria-hidden': true };
-  if (type === 'sprinkler') return <svg {...common}><path d="M5 18h14"/><path d="M12 18v-5"/><path d="M9 13h6"/><path d="M8 9c-1.8.4-3.1 1.2-4 2.3"/><path d="M16 9c1.8.4 3.1 1.2 4 2.3"/><path d="M10 7.5c-.9.2-1.7.6-2.4 1.2"/><path d="M14 7.5c.9.2 1.7.6 2.4 1.2"/></svg>;
-  if (type === 'drop') return <svg {...common}><path d="M12 3s5 5.4 5 9.2A5 5 0 0 1 7 12.2C7 8.4 12 3 12 3Z"/><path d="M9.4 13.2c.5 1.4 1.5 2.1 3 2.2"/></svg>;
-  if (type === 'sensor') return <svg {...common}><rect x="7" y="6" width="10" height="12" rx="2"/><path d="M10 10h4"/><path d="M12 13v2"/><path d="M4 9c-1.1 1.9-1.1 4.1 0 6"/><path d="M20 9c1.1 1.9 1.1 4.1 0 6"/></svg>;
-  if (type === 'tools') return <svg {...common}><path d="M14.5 5.5a4 4 0 0 0-4.8 5.1L4.4 16a1.7 1.7 0 1 0 2.4 2.4l5.4-5.3a4 4 0 0 0 5.1-4.8l-2.4 2.4-2.2-.6-.6-2.2 2.4-2.4Z"/></svg>;
-  if (type === 'pump') return <svg {...common}><path d="M6 19V9h9v10"/><path d="M9 9V6h4v3"/><path d="M15 12h3a2 2 0 0 1 2 2v2"/><path d="M4 19h14"/><circle cx="10.5" cy="14" r="2.2"/></svg>;
-  return <svg {...common}><path d="M5 6v5a3 3 0 0 0 3 3h8a3 3 0 0 1 3 3v1"/><path d="M5 6h5"/><path d="M14 14v-4"/><path d="M12 10h4"/></svg>;
+  const src = serviceIconPaths[type] ?? serviceIconPaths.plumbing;
+  return <img className="service-icon-image" src={src} alt="" aria-hidden="true" width="192" height="192" />;
 }
 
 function App() {
   const locale = getLocaleFromPathname(window.location.pathname);
   const t = contentByLocale[locale];
-  const whatsappHref = whatsappHrefs[locale];
+  const whatsapp = whatsappMessages[locale];
+  const whatsappGeneralHref = whatsappHref(whatsapp.general);
+  const whatsappQuoteHref = whatsappHref(whatsapp.quote);
+  const whatsappProjectHref = whatsappHref(whatsapp.project);
+  const whatsappContactHref = whatsappHref(whatsapp.contact);
+  const whatsappFormErrorHref = whatsappHref(whatsapp.formError);
   const [status, setStatus] = useState<FormStatus>('idle');
   const [trackingId, setTrackingId] = useState<string | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
@@ -153,17 +178,17 @@ function App() {
           <span className="brand-logo-frame"><img className="brand-logo" src="/media/riego-central-logo.png" alt="Riego Central" /></span>
         </a>
         <nav aria-label={locale === 'en' ? 'Main navigation' : 'Navegación principal'}>
-          <a href="#servicios">{t.nav.services}</a><a href="#trabajos">{t.nav.work}</a><a href="#proceso">{t.nav.process}</a>
+          <a href="#servicios">{t.nav.services}</a><a href="#trabajos">{t.nav.work}</a><a href="#proceso">{t.nav.process}</a><a className="nav-blog" href={locale === 'en' ? '/en/blog/' : '/blog/'}>Blog</a>
           <div className="language-switch" aria-label={t.languageLabel}>
             <a href="/" className={locale === 'es' ? 'active' : ''} aria-current={locale === 'es' ? 'page' : undefined}>ES</a><span aria-hidden="true">|</span><a href="/en/" className={locale === 'en' ? 'active' : ''} aria-current={locale === 'en' ? 'page' : undefined}>EN</a>
           </div>
-          <a className="nav-whatsapp" href={whatsappHref} target="_blank" rel="noreferrer">{t.nav.whatsapp}</a>
+          <a className="nav-whatsapp" href={whatsappGeneralHref} target="_blank" rel="noreferrer">{t.nav.whatsapp}</a>
         </nav>
       </header>
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-media" aria-hidden="true"><video autoPlay muted loop playsInline preload="metadata" poster="/media/riego-aspersion-1.jpg"><source src="/media/hero-riego.mp4" type="video/mp4" /></video><div className="hero-overlay" /></div>
-        <div className="hero-content"><span className="eyebrow light">{t.hero.eyebrow}</span><h1 id="hero-title">{t.hero.title}</h1><p>{t.hero.text}</p><div className="hero-actions"><a className="button button-primary" href="#contacto">{t.hero.quote}</a><a className="button button-ghost" href={whatsappHref} target="_blank" rel="noreferrer">{t.hero.whatsapp}</a></div></div>
+        <div className="hero-content"><span className="eyebrow light">{t.hero.eyebrow}</span><h1 id="hero-title">{t.hero.title}</h1><p>{t.hero.text}</p><div className="hero-actions"><a className="button button-primary" href="#contacto">{t.hero.quote}</a><a className="button button-ghost" href={whatsappQuoteHref} target="_blank" rel="noreferrer">{t.hero.whatsapp}</a></div></div>
         <div className="hero-facts" aria-label={locale === 'en' ? 'Main information' : 'Información principal'}>{t.facts.map((fact) => <div key={fact.number}><span>{fact.number}</span><strong>{fact.title}</strong><small>{fact.text}</small></div>)}</div>
       </section>
 
@@ -177,7 +202,7 @@ function App() {
       <section className="audience-section"><div className="section-heading audience-heading"><span className="eyebrow light">{t.audienceHeading.eyebrow}</span><h2>{t.audienceHeading.title}</h2></div><div className="audience-grid">{t.audiences.map((audience, index) => <article className={`audience-card ${index === 0 ? 'featured' : ''}`} key={audience.title}><span>{audience.tag}</span><h3>{audience.title}</h3><p>{audience.text}</p></article>)}</div></section>
 
       <section className="section work-section" id="trabajos">
-        <div className="section-heading work-heading"><div><span className="eyebrow">{t.work.eyebrow}</span><h2>{t.work.title}</h2></div><p>{t.work.text}</p></div>
+        <div className="section-heading work-heading"><div><span className="eyebrow">{t.work.eyebrow}</span><h2>{t.work.title}</h2><p className="work-subtitle">{t.work.text}</p></div></div>
         <div className="work-grid">{[
           { kind: 'image', src: '/media/riego-aspersion-1.jpg', cls: 'work-item work-wide', width: 960, height: 1280 },
           { kind: 'image', src: '/media/riego-goteo-1.jpg', cls: 'work-item work-tall', width: 960, height: 1280 },
@@ -200,25 +225,25 @@ function App() {
         </div>
       </section>
 
-      <section className="quote-banner"><div><span className="eyebrow light">{t.banner.eyebrow}</span><h2>{t.banner.title}</h2></div><a className="button button-white" href={whatsappHref} target="_blank" rel="noreferrer">{t.banner.button}</a></section>
+      <section className="quote-banner"><div><span className="eyebrow light">{t.banner.eyebrow}</span><h2>{t.banner.title}</h2></div><a className="button button-white" href={whatsappProjectHref} target="_blank" rel="noreferrer">{t.banner.button}</a></section>
 
       <section className="faq-section" id="preguntas-frecuentes" aria-labelledby="faq-title"><div className="section-heading faq-heading"><span className="eyebrow">{t.faq.eyebrow}</span><h2 id="faq-title">{t.faq.title}</h2></div><div className="faq-list">{t.faq.items.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div></section>
 
-      <section className="contact-section" id="contacto"><div className="contact-copy"><span className="eyebrow">{t.contact.eyebrow}</span><h2>{t.contact.title}</h2><p>{t.contact.text}</p><div className="contact-channels"><a className="direct-contact" href={whatsappHref} target="_blank" rel="noreferrer"><span>{t.contact.direct}</span><strong>WhatsApp 8631-0650</strong></a><a className="direct-contact" href="mailto:info@riegocentral.com"><span>{t.contact.emailLabel}</span><strong>info@riegocentral.com</strong></a></div></div>
+      <section className="contact-section" id="contacto"><div className="contact-copy"><span className="eyebrow">{t.contact.eyebrow}</span><h2>{t.contact.title}</h2><p>{t.contact.text}</p><div className="contact-channels"><a className="direct-contact" href={whatsappContactHref} target="_blank" rel="noreferrer"><span>{t.contact.direct}</span><strong>WhatsApp 8631-0650</strong></a><a className="direct-contact" href="mailto:info@riegocentral.com"><span>{t.contact.emailLabel}</span><strong>info@riegocentral.com</strong></a></div></div>
         <form className="contact-form" onSubmit={handleSubmit}><div className="form-grid"><label>{t.contact.name}<input name="name" type="text" autoComplete="name" required maxLength={100} /></label><label>{t.contact.phone}<input name="phone" type="tel" autoComplete="tel" required maxLength={30} /></label><label>{t.contact.email}<input name="email" type="email" autoComplete="email" required maxLength={160} /></label><label>{t.contact.service}<select name="service" required defaultValue=""><option value="" disabled>{t.contact.select}</option>{t.contact.options.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label></div>
           <label>{t.contact.location}<input name="location" type="text" required maxLength={160} placeholder={t.contact.locationPlaceholder} /></label><label>{t.contact.message}<textarea name="message" rows={5} required maxLength={2000} /></label>
           <div className="turnstile-wrap" aria-label="Anti-spam verification">{turnstileSiteKey ? <div ref={turnstileContainerRef} /> : <p className="turnstile-config-error">{t.contact.turnstileMissing}</p>}</div>
           <label className="privacy-consent"><input name="privacyConsent" type="checkbox" required /><span>{t.contact.privacyPrefix} <a href={privacyHref} target="_blank" rel="noreferrer">{t.contact.privacyLink}</a> {t.contact.privacySuffix}</span></label>
           <label className="honeypot" aria-hidden="true">Company<input name="company" type="text" tabIndex={-1} autoComplete="off" /></label><button ref={submitButtonRef} className="button button-primary submit-button" type="submit" disabled={status === 'sending'}>{status === 'sending' ? t.contact.sending : t.contact.submit}</button>
-          {status === 'error' && <div className="form-feedback error" role="alert" aria-live="assertive"><span className="form-feedback-icon" aria-hidden="true">!</span><div><strong>{t.contact.errorTitle}</strong><p>{errorMessage || t.contact.errorFallback}</p><a href={whatsappHref} target="_blank" rel="noreferrer">{t.contact.whatsappError}</a></div></div>}
+          {status === 'error' && <div className="form-feedback error" role="alert" aria-live="assertive"><span className="form-feedback-icon" aria-hidden="true">!</span><div><strong>{t.contact.errorTitle}</strong><p>{errorMessage || t.contact.errorFallback}</p><a href={whatsappFormErrorHref} target="_blank" rel="noreferrer">{t.contact.whatsappError}</a></div></div>}
         </form></section>
 
-      {status === 'sent' && trackingId && <div className="success-modal-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) closeSuccessModal(); }}><section className="success-modal-card" role="dialog" aria-modal="true" aria-labelledby="success-modal-title" aria-describedby="success-modal-description"><button ref={modalCloseButtonRef} className="success-modal-close" type="button" onClick={closeSuccessModal} aria-label={t.modal.closeAria}>×</button><div className="success-modal-mark" aria-hidden="true">✓</div><span className="success-modal-eyebrow">{t.modal.eyebrow}</span><h2 id="success-modal-title">{t.modal.title}</h2><p id="success-modal-description">{t.modal.description}</p><div className="success-modal-tracking"><span>{t.modal.idLabel}</span><strong>{trackingId}</strong><button type="button" onClick={copyTrackingId}>{copiedTrackingId ? t.modal.copied : t.modal.copy}</button></div><p className="success-modal-note">{t.modal.note}</p><div className="success-modal-actions"><button className="button button-primary" type="button" onClick={closeSuccessModal}>{t.modal.close}</button><a href={whatsappHref} target="_blank" rel="noreferrer">{t.modal.whatsapp}</a></div></section></div>}
+      {status === 'sent' && trackingId && <div className="success-modal-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) closeSuccessModal(); }}><section className="success-modal-card" role="dialog" aria-modal="true" aria-labelledby="success-modal-title" aria-describedby="success-modal-description"><button ref={modalCloseButtonRef} className="success-modal-close" type="button" onClick={closeSuccessModal} aria-label={t.modal.closeAria}>×</button><div className="success-modal-mark" aria-hidden="true">✓</div><span className="success-modal-eyebrow">{t.modal.eyebrow}</span><h2 id="success-modal-title">{t.modal.title}</h2><p id="success-modal-description">{t.modal.description}</p><div className="success-modal-tracking"><span>{t.modal.idLabel}</span><strong>{trackingId}</strong><button type="button" onClick={copyTrackingId}>{copiedTrackingId ? t.modal.copied : t.modal.copy}</button></div><p className="success-modal-note">{t.modal.note}</p><div className="success-modal-actions"><button className="button button-primary" type="button" onClick={closeSuccessModal}>{t.modal.close}</button><a href={whatsappHref(locale === 'es' ? `Hola, acabo de enviar una solicitud en Riego Central. Mi número de seguimiento es ${trackingId}.` : `Hello, I just submitted a request to Riego Central. My tracking number is ${trackingId}.`)} target="_blank" rel="noreferrer">{t.modal.whatsapp}</a></div></section></div>}
 
       {lightbox && <div className="gallery-lightbox-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) closeLightbox(); }}><section className="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="gallery-lightbox-title"><button ref={galleryCloseButtonRef} className="gallery-lightbox-close" type="button" onClick={closeLightbox} aria-label={locale === 'en' ? 'Close image' : 'Cerrar imagen'}>×</button><img src={lightbox.src} alt={lightbox.alt} /><div className="gallery-lightbox-copy"><h2 id="gallery-lightbox-title">{lightbox.title}</h2><p>{lightbox.meta}</p></div></section></div>}
 
-      <footer><div className="footer-brand"><strong>Riego Central</strong><span>{t.footer.tagline}</span></div><div className="footer-links"><a href={privacyHref}>{t.footer.privacy}</a><a href={termsHref}>{t.footer.terms}</a><a href={complaintsHref}>{t.footer.complaints}</a><a href="mailto:info@riegocentral.com">info@riegocentral.com</a></div><div className="footer-meta"><span>Costa Rica</span><a href={whatsappHref} target="_blank" rel="noreferrer">8631-0650</a><span>© {new Date().getFullYear()}</span></div></footer>
-      <div className="floating-actions" aria-label={t.footer.quickAria}><a className="floating-top" href="#top" aria-label={t.footer.topAria}>↑</a><a className="floating-whatsapp" href={whatsappHref} target="_blank" rel="noreferrer" aria-label={t.footer.whatsappAria}><span aria-hidden="true">WA</span><strong>WhatsApp</strong></a></div>
+      <footer><div className="footer-brand"><strong>Riego Central</strong><span>{t.footer.tagline}</span></div><div className="footer-links"><a href={locale === 'en' ? '/en/blog/' : '/blog/'}>Blog</a><a href={privacyHref}>{t.footer.privacy}</a><a href={termsHref}>{t.footer.terms}</a><a href={complaintsHref}>{t.footer.complaints}</a><a href="mailto:info@riegocentral.com">info@riegocentral.com</a></div><div className="footer-meta"><span>Costa Rica</span><a href={whatsappGeneralHref} target="_blank" rel="noreferrer">8631-0650</a><span>© {new Date().getFullYear()}</span></div></footer>
+      <div className="floating-actions" aria-label={t.footer.quickAria}><a className="floating-top" href="#top" aria-label={t.footer.topAria}>↑</a><a className="floating-whatsapp blog-floating-whatsapp" href={whatsappGeneralHref} target="_blank" rel="noreferrer" aria-label={t.footer.whatsappAria}><img src="/media/whatsapp-symbol-logo.svg" alt="" aria-hidden="true" /></a></div>
     </main>
   );
 }
