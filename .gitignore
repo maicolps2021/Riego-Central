@@ -11,4 +11,6 @@ dist
 *.nxlab-backup-*
 
 # Material fuente local / archivos pesados
-media/
+/media/
+# Copia fuente duplicada del recurso publicado en public/media/blog/
+/blog/sprinkler watering lawn.jpg

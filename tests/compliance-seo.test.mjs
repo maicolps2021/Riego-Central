@@ -196,7 +196,7 @@ test('Spanish and English entry documents contain canonical and hreflang metadat
   assert.doesNotMatch(englishIndex, /noindex,nofollow/);
 });
 
-test('English legal pages exist, preserve prelaunch noindex, and link to Spanish equivalents', () => {
+test('English legal pages remain intentionally noindex while allowing link following', () => {
   const pairs = [
     ['public/en/privacy/index.html', '/privacidad/', 'Privacy Policy'],
     ['public/en/terms/index.html', '/terminos/', 'Terms of Use'],
@@ -206,7 +206,7 @@ test('English legal pages exist, preserve prelaunch noindex, and link to Spanish
     assert.equal(fs.existsSync(new URL(`../${path}`, import.meta.url)), true, `${path} should exist`);
     const page = read(path);
     assert.match(page, /<html lang="en">/);
-    assert.match(page, /noindex,nofollow/);
+    assert.match(page, /noindex,follow/);
     assert.match(page, new RegExp(heading));
     assert.match(page, new RegExp(`href="${spanishPath.replaceAll('/', '\\/')}"`));
     assert.match(page, /hreflang="en"/);
@@ -222,6 +222,7 @@ test('Spanish legal pages expose equivalent English hreflang and language switch
   ];
   for (const [path, englishPath] of pairs) {
     const page = read(path);
+    assert.match(page, /<meta name="robots" content="noindex,follow" \/>/);
     assert.match(page, /hreflang="es-CR"/);
     assert.match(page, /hreflang="en"/);
     assert.match(page, new RegExp(`href="${englishPath.replaceAll('/', '\\/')}"`));
