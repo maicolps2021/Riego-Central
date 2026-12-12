@@ -1,0 +1,974 @@
+[
+  {
+    "id": "commercial",
+    "image": "/media/services/riego-comercial-jardines.webp",
+    "width": 1440,
+    "height": 765,
+    "es": {
+      "path": "/servicios/riego-comercial/",
+      "name": "Riego comercial",
+      "title": "Sistemas de riego comercial en Costa Rica | Riego Central",
+      "description": "Instalación, revisión y mantenimiento de sistemas de riego para empresas y áreas verdes comerciales en Costa Rica. Solicite una cotización.",
+      "h1": "Sistemas de riego comercial en Costa Rica",
+      "intro": "Atendemos empresas y propiedades comerciales que necesitan instalar, revisar o mejorar sus sistemas de riego. Evaluamos las áreas verdes, el suministro de agua y las condiciones de cada sitio antes de definir el trabajo.",
+      "alt": "Jardines y áreas verdes junto a un edificio",
+      "sections": [
+        {
+          "title": "Soluciones para propiedades comerciales",
+          "text": "El sistema debe adaptarse al tamaño del área, las plantas, la distribución del agua y las condiciones del sitio. Una revisión permite valorar si conviene ajustar el sistema existente o proponer una nueva instalación.",
+          "items": [
+            "Instalación y mantenimiento de riego por aspersión y goteo.",
+            "Revisión de cobertura, programación, controles y sensores de lluvia.",
+            "Reparación y mejoras de instalaciones existentes según evaluación."
+          ]
+        },
+        {
+          "title": "Qué necesitamos para evaluar su proyecto",
+          "text": "Indíquenos la ubicación, el tipo de propiedad, el área que requiere riego y si ya existe un sistema. Las fotografías o videos ayudan a comprender la solicitud antes de coordinar el siguiente paso.",
+          "items": [
+            "Ubicación y tipo de propiedad.",
+            "Descripción del sistema o área verde.",
+            "Problemas observados, si corresponde."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Pueden revisar un sistema de riego comercial existente?",
+          "a": "Sí. Revisamos sistemas existentes y evaluamos los ajustes, reparaciones o mejoras que puedan requerir."
+        },
+        {
+          "q": "¿Cuánto cuesta instalar riego comercial?",
+          "a": "El costo se determina por cotización según las características del proyecto. Si se requiere una visita técnica, le informaremos su costo y alcance antes de coordinarla."
+        },
+        {
+          "q": "¿Atienden empresas fuera de la Gran Área Metropolitana?",
+          "a": "Recibimos solicitudes de todo Costa Rica y revisamos cada caso según la ubicación, el servicio requerido y las condiciones del proyecto."
+        }
+      ]
+    },
+    "en": {
+      "path": "/en/services/commercial-irrigation/",
+      "name": "Commercial irrigation",
+      "title": "Commercial Irrigation in Costa Rica | Riego Central",
+      "description": "Installation, inspection and maintenance of irrigation systems for businesses and commercial green areas in Costa Rica. Request a quote.",
+      "h1": "Commercial irrigation systems in Costa Rica",
+      "intro": "We help businesses and commercial properties install, inspect or improve irrigation systems. We consider the landscaped areas, water supply and site conditions before defining the work.",
+      "alt": "Gardens and green areas beside a building",
+      "sections": [
+        {
+          "title": "Solutions for commercial properties",
+          "text": "An irrigation system should suit the size of the area, the plants, water distribution and site conditions. An inspection helps determine whether an existing system needs adjustments or a new installation is appropriate.",
+          "items": [
+            "Installation and maintenance of sprinkler and drip irrigation.",
+            "Review of coverage, scheduling, controllers and rain sensors.",
+            "Repairs and improvements to existing installations, subject to assessment."
+          ]
+        },
+        {
+          "title": "Information for evaluating your project",
+          "text": "Tell us the location, property type, area that needs irrigation and whether a system is already installed. Photos or videos can help us understand your request before arranging the next step.",
+          "items": [
+            "Location and property type.",
+            "Description of the system or green area.",
+            "Any observed problems."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you inspect an existing commercial irrigation system?",
+          "a": "Yes. We inspect existing systems and evaluate the adjustments, repairs or improvements they may require."
+        },
+        {
+          "q": "How much does commercial irrigation installation cost?",
+          "a": "Pricing is by quote, based on project requirements. If a technical visit is needed, we will explain its cost and scope before arranging it."
+        },
+        {
+          "q": "Do you serve businesses outside the Greater Metropolitan Area?",
+          "a": "We receive requests from throughout Costa Rica and assess each case based on location, service and project conditions."
+        }
+      ]
+    },
+    "gallery": [
+      {
+        "src": "/media/services/riego-comercial-aspersion.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Aspersión en un jardín con vegetación",
+        "en": "Sprinkler irrigation in a landscaped garden"
+      },
+      {
+        "src": "/media/services/riego-comercial-cobertura.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Aspersor distribuyendo agua sobre césped",
+        "en": "Sprinkler distributing water across grass"
+      }
+    ]
+  },
+  {
+    "id": "maintenance",
+    "image": "/media/services/mantenimiento-revision-riego.webp",
+    "width": 1440,
+    "height": 765,
+    "es": {
+      "path": "/servicios/mantenimiento-riego/",
+      "name": "Mantenimiento y reparación de riego",
+      "title": "Mantenimiento y reparación de riego | Riego Central",
+      "description": "Revisión, mantenimiento preventivo y correctivo de sistemas de riego en Costa Rica. Consulte por fugas, aspersores, controles y mejoras.",
+      "h1": "Mantenimiento y reparación de sistemas de riego en Costa Rica",
+      "intro": "Revisamos sistemas de riego existentes para identificar problemas de funcionamiento y valorar ajustes, reparaciones o mejoras. Atendemos necesidades de mantenimiento preventivo y correctivo según las condiciones de cada instalación.",
+      "alt": "Revisión de un área de riego con herramientas",
+      "sections": [
+        {
+          "title": "Cuándo conviene solicitar una revisión",
+          "text": "Un sistema puede encender y aun así distribuir el agua de forma deficiente. Si observa cambios en el funcionamiento, conviene revisar las condiciones antes de decidir qué componentes necesitan atención.",
+          "items": [
+            "Zonas secas o encharcamientos en el jardín.",
+            "Aspersores desviados, fugas o cambios en la presión.",
+            "Problemas de programación, válvulas o controles."
+          ]
+        },
+        {
+          "title": "Qué puede incluir el mantenimiento",
+          "text": "Según el diagnóstico, el técnico puede revisar la cobertura, ajustar componentes y evaluar la necesidad de reparaciones o repuestos. La visita técnica y los trabajos adicionales se coordinan según el alcance informado.",
+          "items": [
+            "Revisión del sistema existente.",
+            "Ajustes dentro del alcance de la visita.",
+            "Cotización de trabajos adicionales o repuestos cuando corresponda."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué incluye la visita técnica?",
+          "a": "Incluye la revisión del sistema y los ajustes que puedan realizarse dentro del alcance de la visita. El técnico determinará si se requieren reparaciones adicionales o repuestos."
+        },
+        {
+          "q": "¿El costo de la visita se aplica a la reparación?",
+          "a": "Depende de la evaluación técnica, los trabajos necesarios y los materiales requeridos. El técnico le indicará si es posible aplicar parte del costo de la visita a la reparación."
+        },
+        {
+          "q": "¿Puedo solicitar mantenimiento aunque no haya instalado el sistema con Riego Central?",
+          "a": "Sí. Atendemos solicitudes de revisión y mantenimiento de sistemas existentes, según las condiciones de cada caso."
+        }
+      ]
+    },
+    "en": {
+      "path": "/en/services/irrigation-maintenance/",
+      "name": "Irrigation maintenance and repair",
+      "title": "Irrigation Maintenance & Repair | Riego Central",
+      "description": "Preventive and corrective irrigation maintenance in Costa Rica. Ask about leaks, sprinklers, controllers, inspections and improvements.",
+      "h1": "Irrigation maintenance and repair in Costa Rica",
+      "intro": "We inspect existing irrigation systems to identify operating problems and evaluate adjustments, repairs or improvements. Preventive and corrective maintenance is assessed according to the conditions of each installation.",
+      "alt": "Inspection of an irrigation area using tools",
+      "sections": [
+        {
+          "title": "When to request an inspection",
+          "text": "A system can turn on and still distribute water poorly. If you notice changes in its operation, an inspection can help determine which components need attention.",
+          "items": [
+            "Dry areas or pooling water in the garden.",
+            "Misdirected sprinklers, leaks or changes in pressure.",
+            "Scheduling, valve or controller problems."
+          ]
+        },
+        {
+          "title": "What maintenance may involve",
+          "text": "Depending on the assessment, the technician can review coverage, adjust components and evaluate the need for repairs or replacement parts. The visit and any additional work are arranged according to the agreed scope.",
+          "items": [
+            "Inspection of the existing system.",
+            "Adjustments within the scope of the visit.",
+            "A quote for additional work or parts when required."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What does the technical visit include?",
+          "a": "It includes inspecting the system and making adjustments that are possible within the scope of the visit. The technician will determine whether additional repairs or parts are needed."
+        },
+        {
+          "q": "Can the visit fee be applied to the repair?",
+          "a": "It depends on the technical assessment, required work and materials. The technician will explain whether part of the visit fee can be applied to the repair."
+        },
+        {
+          "q": "Can I request maintenance for a system not installed by Riego Central?",
+          "a": "Yes. We receive inspection and maintenance requests for existing systems, subject to the conditions of each case."
+        }
+      ]
+    },
+    "gallery": [
+      {
+        "src": "/media/services/mantenimiento-valvulas-riego.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Conjunto de tuberías y válvulas de riego",
+        "en": "Irrigation pipes and valves"
+      },
+      {
+        "src": "/media/services/mantenimiento-aspersor.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Aspersor de riego en funcionamiento",
+        "en": "Operating irrigation sprinkler"
+      }
+    ]
+  },
+  {
+    "id": "residential",
+    "image": "/media/services/riego-residencial-cesped.webp",
+    "width": 1440,
+    "height": 765,
+    "es": {
+      "path": "/servicios/riego-residencial/",
+      "name": "Riego residencial",
+      "title": "Instalación de riego residencial | Riego Central",
+      "description": "Sistemas de riego residencial por aspersión y goteo para jardines, césped y plantas en Costa Rica. Instalación, revisión y mantenimiento por cotización.",
+      "h1": "Instalación y mantenimiento de riego residencial en Costa Rica",
+      "intro": "Instalamos y revisamos sistemas de riego para jardines, césped, plantas y árboles en propiedades residenciales. Evaluamos el espacio y las condiciones del suministro de agua para proponer una solución adecuada.",
+      "alt": "Aspersor regando un jardín de césped",
+      "sections": [
+        {
+          "title": "Qué tipo de riego necesita su jardín",
+          "text": "La aspersión suele utilizarse para áreas de césped y el goteo permite dirigir el agua hacia plantas o zonas concretas. La elección depende del diseño del jardín, las necesidades de las plantas y las características del sitio.",
+          "items": [
+            "Riego por aspersión para césped y áreas verdes.",
+            "Riego por goteo para plantas, árboles, macetas y bonsáis.",
+            "Controles, programación y sensores de lluvia según las necesidades del proyecto."
+          ]
+        },
+        {
+          "title": "Instalaciones nuevas y sistemas existentes",
+          "text": "Puede solicitar una evaluación tanto para un jardín nuevo como para un sistema que ya funciona. Revisamos los problemas que describe y coordinamos una visita técnica si es necesaria.",
+          "items": [
+            "Cuéntenos dónde se encuentra y qué áreas desea regar.",
+            "Indique si dispone de un sistema instalado.",
+            "Comparta fotos del jardín o de los problemas observados."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Instalan sistemas de riego para jardines pequeños?",
+          "a": "Recibimos solicitudes para propiedades residenciales y evaluamos cada proyecto según sus características."
+        },
+        {
+          "q": "¿Puedo mejorar un sistema de riego existente?",
+          "a": "Sí. Revisamos instalaciones existentes y valoramos reparaciones, ajustes o mejoras según la evaluación técnica."
+        },
+        {
+          "q": "¿Cómo solicito una cotización?",
+          "a": "Escríbanos por WhatsApp o utilice el formulario. Indique la ubicación, el tipo de jardín y lo que necesita. Si hace falta una visita, le informaremos su costo y alcance previamente."
+        }
+      ]
+    },
+    "en": {
+      "path": "/en/services/residential-irrigation/",
+      "name": "Residential irrigation",
+      "title": "Residential Irrigation Installation | Riego Central",
+      "description": "Residential sprinkler and drip irrigation for gardens, lawns and plants in Costa Rica. Installation, inspection and maintenance by quote.",
+      "h1": "Residential irrigation installation and maintenance in Costa Rica",
+      "intro": "We install and inspect irrigation systems for gardens, lawns, plants and trees at residential properties. We assess the space and water supply conditions to propose a suitable solution.",
+      "alt": "Sprinkler watering a lawn",
+      "sections": [
+        {
+          "title": "What kind of irrigation does your garden need?",
+          "text": "Sprinklers are commonly used for lawn areas, while drip irrigation delivers water to specific plants or zones. The choice depends on the garden layout, plant needs and site conditions.",
+          "items": [
+            "Sprinkler irrigation for lawns and green areas.",
+            "Drip irrigation for plants, trees, pots and bonsai.",
+            "Controllers, scheduling and rain sensors according to project needs."
+          ]
+        },
+        {
+          "title": "New installations and existing systems",
+          "text": "You can request an assessment for a new garden or an existing irrigation system. We review the issues you describe and arrange a technical visit if needed.",
+          "items": [
+            "Tell us your location and the areas that need watering.",
+            "Let us know if a system is already installed.",
+            "Share photos of the garden or observed problems."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you install irrigation systems for small gardens?",
+          "a": "We receive residential property requests and evaluate each project according to its characteristics."
+        },
+        {
+          "q": "Can I improve an existing irrigation system?",
+          "a": "Yes. We inspect existing installations and assess repairs, adjustments or improvements based on the technical evaluation."
+        },
+        {
+          "q": "How do I request a quote?",
+          "a": "Contact us on WhatsApp or use the form. Tell us your location, garden type and requirements. If a visit is needed, we will explain its cost and scope beforehand."
+        }
+      ]
+    },
+    "gallery": [
+      {
+        "src": "/media/services/riego-residencial-jardin.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Jardín residencial con plantas ornamentales",
+        "en": "Residential garden with ornamental plants"
+      },
+      {
+        "src": "/media/services/riego-residencial-conexion.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Conexión de una tubería de riego",
+        "en": "Irrigation pipe connection"
+      }
+    ]
+  },
+  {
+    "id": "sprinkler",
+    "image": "/media/services/aspersion-cesped.webp",
+    "width": 1440,
+    "height": 765,
+    "gallery": [
+      {
+        "src": "/media/services/aspersion-revision.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Revisión de un aspersor",
+        "en": "Sprinkler inspection"
+      },
+      {
+        "src": "/media/services/aspersion-cobertura.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Aspersor distribuyendo agua",
+        "en": "Sprinkler distributing water"
+      }
+    ],
+    "es": {
+      "path": "/servicios/riego-aspersion/",
+      "name": "Riego por aspersión",
+      "title": "Riego por aspersión en Costa Rica | Riego Central",
+      "description": "Instalación y mantenimiento de riego por aspersión para jardines, césped y áreas verdes en Costa Rica.",
+      "h1": "Riego por aspersión en Costa Rica",
+      "intro": "Instalamos y revisamos sistemas de aspersión para jardines y áreas verdes. Evaluamos el terreno y el suministro de agua según cada proyecto.",
+      "sections": [
+        {
+          "title": "Soluciones para su espacio",
+          "text": "La distribución del agua debe adaptarse a las características del sitio.",
+          "items": [
+            "Instalación de sistemas de aspersión.",
+            "Revisión de cobertura y funcionamiento.",
+            "Ajustes y reparaciones según evaluación."
+          ]
+        },
+        {
+          "title": "Cuándo solicitar una revisión",
+          "text": "Si observa zonas secas, aspersores desviados o agua fuera de la zona de riego, podemos revisar el sistema.",
+          "items": [
+            "Indique la ubicación.",
+            "Describa las fallas.",
+            "Comparta fotos del funcionamiento."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Atienden jardines y césped?",
+          "a": "Sí, evaluamos solicitudes para jardines, césped y áreas verdes."
+        },
+        {
+          "q": "¿Revisan aspersores existentes?",
+          "a": "Sí, podemos evaluar ajustes, reparaciones y repuestos."
+        },
+        {
+          "q": "¿Cuánto cuesta?",
+          "a": "El trabajo se realiza por cotización. Si requiere visita técnica, informaremos previamente su costo y alcance."
+        }
+      ],
+      "alt": "Aspersión sobre césped"
+    },
+    "en": {
+      "path": "/en/services/sprinkler-irrigation/",
+      "name": "Sprinkler irrigation",
+      "title": "Sprinkler Irrigation in Costa Rica | Riego Central",
+      "description": "Sprinkler irrigation installation and maintenance for gardens, lawns and green areas in Costa Rica.",
+      "h1": "Sprinkler irrigation in Costa Rica",
+      "intro": "We install and inspect sprinkler systems for gardens and green areas, assessing site and water supply conditions for each project.",
+      "sections": [
+        {
+          "title": "Solutions for your space",
+          "text": "Water distribution should suit the site conditions.",
+          "items": [
+            "Sprinkler system installation.",
+            "Coverage and operation checks.",
+            "Adjustments and repairs based on assessment."
+          ]
+        },
+        {
+          "title": "When to request an inspection",
+          "text": "If you notice dry areas, misdirected sprinklers or water outside the irrigation area, we can inspect the system.",
+          "items": [
+            "Provide the location.",
+            "Describe the problems.",
+            "Share photos of the system operating."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you serve gardens and lawns?",
+          "a": "Yes, we assess requests for gardens, lawns and green areas."
+        },
+        {
+          "q": "Do you inspect existing sprinklers?",
+          "a": "Yes, we assess adjustments, repairs and replacement parts."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "All work is priced by quote. If a technical visit is needed, we will explain its cost and scope beforehand."
+        }
+      ],
+      "alt": "Sprinkler irrigation over grass"
+    }
+  },
+  {
+    "id": "drip",
+    "image": "/media/services/goteo-linea-plantas.webp",
+    "width": 1440,
+    "height": 765,
+    "gallery": [
+      {
+        "src": "/media/services/goteo-invernadero.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Plantas en un invernadero",
+        "en": "Plants in a greenhouse"
+      },
+      {
+        "src": "/media/services/goteo-instalacion.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Instalación de línea de riego",
+        "en": "Installing an irrigation line"
+      }
+    ],
+    "es": {
+      "path": "/servicios/riego-goteo/",
+      "name": "Riego por goteo",
+      "title": "Riego por goteo en Costa Rica | Riego Central",
+      "description": "Riego por goteo para plantas, árboles, jardines, bonsáis e invernaderos en Costa Rica.",
+      "h1": "Riego por goteo en Costa Rica",
+      "intro": "Instalamos, revisamos y mantenemos sistemas de goteo para plantas, jardines, árboles, bonsáis e invernaderos.",
+      "sections": [
+        {
+          "title": "Riego dirigido a las plantas",
+          "text": "La configuración depende de las plantas, las zonas y el suministro disponible.",
+          "items": [
+            "Líneas de riego para plantas y árboles.",
+            "Soluciones para macetas, bonsáis e invernaderos.",
+            "Revisión y mejoras de instalaciones existentes."
+          ]
+        },
+        {
+          "title": "Información para evaluar el proyecto",
+          "text": "Cuéntenos qué desea regar y si dispone de un sistema existente.",
+          "items": [
+            "Ubicación y tipo de jardín.",
+            "Zonas o plantas que requieren riego.",
+            "Fotos de la instalación, si existe."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Atienden plantas en macetas?",
+          "a": "Sí, evaluamos proyectos para plantas, macetas y bonsáis."
+        },
+        {
+          "q": "¿Revisan goteros obstruidos?",
+          "a": "Podemos revisar el funcionamiento y valorar los ajustes necesarios."
+        },
+        {
+          "q": "¿Atienden invernaderos?",
+          "a": "Sí, recibimos solicitudes y evaluamos cada proyecto por cotización."
+        }
+      ],
+      "alt": "Línea de riego por goteo junto a plantas"
+    },
+    "en": {
+      "path": "/en/services/drip-irrigation/",
+      "name": "Drip irrigation",
+      "title": "Drip Irrigation in Costa Rica | Riego Central",
+      "description": "Drip irrigation for plants, trees, gardens, bonsai and greenhouses in Costa Rica.",
+      "h1": "Drip irrigation in Costa Rica",
+      "intro": "We install, inspect and maintain drip systems for plants, gardens, trees, bonsai and greenhouses.",
+      "sections": [
+        {
+          "title": "Water directed to plants",
+          "text": "Configuration depends on plants, zones and available water supply.",
+          "items": [
+            "Irrigation lines for plants and trees.",
+            "Solutions for pots, bonsai and greenhouses.",
+            "Inspection and improvement of existing installations."
+          ]
+        },
+        {
+          "title": "Information for an assessment",
+          "text": "Tell us what you want to water and whether a system is already installed.",
+          "items": [
+            "Location and garden type.",
+            "Zones or plants requiring irrigation.",
+            "Photos of the installation, if present."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you serve potted plants?",
+          "a": "Yes, we assess projects for plants, pots and bonsai."
+        },
+        {
+          "q": "Do you inspect blocked emitters?",
+          "a": "We can inspect operation and assess necessary adjustments."
+        },
+        {
+          "q": "Do you serve greenhouses?",
+          "a": "Yes, we receive requests and evaluate each project by quote."
+        }
+      ],
+      "alt": "Drip irrigation line beside plants"
+    }
+  },
+  {
+    "id": "pump",
+    "image": "/media/services/bombeo-bombas-tanque.webp",
+    "width": 1440,
+    "height": 765,
+    "gallery": [
+      {
+        "src": "/media/services/bombeo-tanque-presion.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Tanque y componentes de bombeo",
+        "en": "Tank and pumping components"
+      },
+      {
+        "src": "/media/services/bombeo-medicion-presion.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Manómetro y control de presión",
+        "en": "Pressure gauge and control components"
+      }
+    ],
+    "es": {
+      "path": "/servicios/sistemas-de-bombeo/",
+      "name": "Tanques y sistemas de bombeo",
+      "title": "Tanques y sistemas de bombeo | Riego Central",
+      "description": "Instalación de tanques y sistemas de bombeo para agua potable en Costa Rica.",
+      "h1": "Tanques y sistemas de bombeo en Costa Rica",
+      "intro": "Atendemos solicitudes de instalación de tanques y sistemas de bombeo para agua potable. Evaluamos las condiciones de la propiedad antes de definir el alcance.",
+      "sections": [
+        {
+          "title": "Almacenamiento y bombeo",
+          "text": "Los componentes se seleccionan según las condiciones del suministro y de la propiedad.",
+          "items": [
+            "Instalación de tanques para agua potable.",
+            "Sistemas de bombeo y conexiones relacionadas.",
+            "Evaluación de instalaciones existentes."
+          ]
+        },
+        {
+          "title": "Datos para una evaluación",
+          "text": "Indique si tiene tanque, bomba o instalación previa y qué necesita resolver.",
+          "items": [
+            "Ubicación y tipo de propiedad.",
+            "Fotos de los componentes existentes.",
+            "Descripción de la necesidad de agua."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Instalan tanques para agua potable?",
+          "a": "Sí, evaluamos solicitudes de tanques y sistemas de bombeo para agua potable."
+        },
+        {
+          "q": "¿Pueden evaluar una instalación existente?",
+          "a": "Recibimos solicitudes y definimos el alcance según las condiciones de cada instalación."
+        },
+        {
+          "q": "¿Tienen precio fijo?",
+          "a": "No, todos los trabajos se realizan por cotización."
+        }
+      ],
+      "alt": "Bombas y componentes de agua"
+    },
+    "en": {
+      "path": "/en/services/water-tanks-pumping/",
+      "name": "Water tanks and pumping systems",
+      "title": "Water Tanks & Pumping Systems | Riego Central",
+      "description": "Drinking water tank and pumping system installation in Costa Rica.",
+      "h1": "Water tanks and pumping systems in Costa Rica",
+      "intro": "We handle installation requests for drinking water tanks and pumping systems. We assess property conditions before defining the scope.",
+      "sections": [
+        {
+          "title": "Storage and pumping",
+          "text": "Components are selected according to water supply and property conditions.",
+          "items": [
+            "Drinking water tank installation.",
+            "Pumping systems and related connections.",
+            "Assessment of existing installations."
+          ]
+        },
+        {
+          "title": "Information for assessment",
+          "text": "Tell us whether you have a tank, pump or previous installation and what you need to address.",
+          "items": [
+            "Location and property type.",
+            "Photos of existing components.",
+            "Description of your water needs."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you install drinking water tanks?",
+          "a": "Yes, we assess requests for drinking water tanks and pumping systems."
+        },
+        {
+          "q": "Can you assess an existing installation?",
+          "a": "We receive requests and define the scope according to installation conditions."
+        },
+        {
+          "q": "Do you have fixed prices?",
+          "a": "No, all work is priced by quote."
+        }
+      ],
+      "alt": "Pumps and water system components"
+    }
+  },
+  {
+    "id": "plumbing",
+    "image": "/media/services/fontaneria-reparacion.webp",
+    "width": 1440,
+    "height": 765,
+    "gallery": [
+      {
+        "src": "/media/services/fontaneria-valvulas.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Válvula de una tubería exterior",
+        "en": "Valve in an outdoor pipe"
+      },
+      {
+        "src": "/media/services/fontaneria-tuberia.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Conexión de tubería",
+        "en": "Pipe connection"
+      }
+    ],
+    "es": {
+      "path": "/servicios/fontaneria/",
+      "name": "Fontanería",
+      "title": "Fontanería y reparaciones de agua | Riego Central",
+      "description": "Fontanería y reparaciones relacionadas con sistemas de agua para hogares y empresas en Costa Rica.",
+      "h1": "Fontanería y reparaciones de agua en Costa Rica",
+      "intro": "Atendemos solicitudes de fontanería y reparaciones relacionadas con sistemas de agua para hogares, empresas y proyectos.",
+      "sections": [
+        {
+          "title": "Trabajos de fontanería",
+          "text": "Las condiciones de las conexiones y tuberías determinan el alcance de la intervención.",
+          "items": [
+            "Reparaciones relacionadas con fugas y conexiones.",
+            "Revisión de tuberías y componentes de agua.",
+            "Trabajos generales según evaluación."
+          ]
+        },
+        {
+          "title": "Cómo solicitar atención",
+          "text": "Describa el problema y, cuando sea posible, comparta fotos de la zona afectada.",
+          "items": [
+            "Ubicación y tipo de propiedad.",
+            "Descripción del problema.",
+            "Fotos de las conexiones afectadas."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Atienden hogares?",
+          "a": "Sí, recibimos solicitudes de hogares, empresas y proyectos."
+        },
+        {
+          "q": "¿Pueden cotizar sin visita?",
+          "a": "Depende del problema y de la información disponible."
+        },
+        {
+          "q": "¿Los repuestos se incluyen en la visita?",
+          "a": "Los repuestos y trabajos adicionales se determinan y cotizan según la evaluación técnica."
+        }
+      ],
+      "alt": "Reparación de una conexión de fontanería"
+    },
+    "en": {
+      "path": "/en/services/plumbing/",
+      "name": "Plumbing",
+      "title": "Plumbing and Water Repairs | Riego Central",
+      "description": "Plumbing and water-related repairs for homes and businesses in Costa Rica.",
+      "h1": "Plumbing and water repairs in Costa Rica",
+      "intro": "We receive plumbing and water-related repair requests for homes, businesses and projects.",
+      "sections": [
+        {
+          "title": "Plumbing work",
+          "text": "Connection and pipe conditions determine the required intervention.",
+          "items": [
+            "Repairs related to leaks and connections.",
+            "Inspection of pipes and water components.",
+            "General work subject to assessment."
+          ]
+        },
+        {
+          "title": "How to request service",
+          "text": "Describe the issue and share photos of the affected area when possible.",
+          "items": [
+            "Location and property type.",
+            "Description of the problem.",
+            "Photos of affected connections."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you serve homes?",
+          "a": "Yes, we receive requests for homes, businesses and projects."
+        },
+        {
+          "q": "Can you quote without a visit?",
+          "a": "It depends on the issue and available information."
+        },
+        {
+          "q": "Are parts included in the visit?",
+          "a": "Parts and additional work are determined and quoted according to the technical assessment."
+        }
+      ],
+      "alt": "Repair of a plumbing connection"
+    }
+  },
+  {
+    "id": "fields",
+    "image": "/media/services/riego-canchas-aspersion.webp",
+    "width": 1440,
+    "height": 765,
+    "gallery": [
+      {
+        "src": "/media/services/riego-canchas-detalle.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Aspersor regando césped",
+        "en": "Sprinkler watering grass"
+      },
+      {
+        "src": "/media/services/riego-canchas-cobertura.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Riego en sectores de una cancha",
+        "en": "Irrigation in different areas of a sports field"
+      }
+    ],
+    "es": {
+      "path": "/servicios/riego-canchas/",
+      "name": "Riego para canchas",
+      "title": "Riego para canchas de fútbol | Riego Central",
+      "description": "Instalación y mantenimiento de riego para canchas de fútbol y proyectos especiales en Costa Rica.",
+      "h1": "Riego para canchas de fútbol en Costa Rica",
+      "intro": "Evaluamos proyectos de riego para canchas de fútbol y otras instalaciones con necesidades particulares.",
+      "sections": [
+        {
+          "title": "Riego para instalaciones deportivas",
+          "text": "Cada proyecto requiere valorar el terreno, el área y el suministro de agua.",
+          "items": [
+            "Instalación de sistemas de riego.",
+            "Revisión de cobertura y funcionamiento.",
+            "Mantenimiento y mejoras según evaluación."
+          ]
+        },
+        {
+          "title": "Información para cotizar",
+          "text": "Indique las características de la cancha y si existe riego instalado.",
+          "items": [
+            "Ubicación y dimensiones aproximadas.",
+            "Descripción del suministro de agua.",
+            "Fotos del terreno y del sistema."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Trabajan con canchas de fútbol?",
+          "a": "Sí, evaluamos solicitudes de riego para canchas de fútbol."
+        },
+        {
+          "q": "¿Revisan sistemas existentes?",
+          "a": "Sí, podemos revisar el funcionamiento y valorar ajustes o reparaciones."
+        },
+        {
+          "q": "¿Cómo se cotiza una cancha?",
+          "a": "El precio depende de las condiciones y el alcance del proyecto."
+        }
+      ],
+      "alt": "Aspersión de agua en una cancha"
+    },
+    "en": {
+      "path": "/en/services/sports-field-irrigation/",
+      "name": "Sports field irrigation",
+      "title": "Football Field Irrigation | Riego Central",
+      "description": "Irrigation installation and maintenance for football fields and special projects in Costa Rica.",
+      "h1": "Football field irrigation in Costa Rica",
+      "intro": "We assess irrigation projects for football fields and other facilities with specific requirements.",
+      "sections": [
+        {
+          "title": "Irrigation for sports facilities",
+          "text": "Each project requires assessment of the site, area and water supply.",
+          "items": [
+            "Irrigation system installation.",
+            "Coverage and operation checks.",
+            "Maintenance and improvements based on assessment."
+          ]
+        },
+        {
+          "title": "Information for a quote",
+          "text": "Describe the field and whether irrigation is already installed.",
+          "items": [
+            "Location and approximate dimensions.",
+            "Description of the water supply.",
+            "Photos of the site and system."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do you work with football fields?",
+          "a": "Yes, we assess football field irrigation requests."
+        },
+        {
+          "q": "Do you inspect existing systems?",
+          "a": "Yes, we can inspect operation and evaluate adjustments or repairs."
+        },
+        {
+          "q": "How is a field project priced?",
+          "a": "Pricing depends on project conditions and scope."
+        }
+      ],
+      "alt": "Sprinkler irrigation on a sports field"
+    }
+  },
+  {
+    "id": "sensor",
+    "image": "/media/services/riego-control-valvula.webp",
+    "width": 1440,
+    "height": 765,
+    "gallery": [
+      {
+        "src": "/media/services/riego-revision-control.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Revisión de controles cerca de un jardín",
+        "en": "Review of controls beside a garden"
+      },
+      {
+        "src": "/media/services/riego-lineas-plantas.webp",
+        "width": 1440,
+        "height": 765,
+        "es": "Líneas de riego junto a plantas",
+        "en": "Irrigation lines beside plants"
+      }
+    ],
+    "es": {
+      "path": "/servicios/controles-sensores-riego/",
+      "name": "Controles y sensores de riego",
+      "title": "Controles y sensores de riego | Riego Central",
+      "description": "Programación de controles de riego y sensores de lluvia en Costa Rica.",
+      "h1": "Controles y sensores de riego en Costa Rica",
+      "intro": "Revisamos la programación de controles e instalamos sensores de lluvia según las condiciones de cada proyecto.",
+      "sections": [
+        {
+          "title": "Revisión y programación",
+          "text": "Evaluamos los controles existentes y los ajustes necesarios para el sistema.",
+          "items": [
+            "Programación de controles de riego.",
+            "Revisión de configuración y funcionamiento.",
+            "Instalación de sensores de lluvia según evaluación."
+          ]
+        },
+        {
+          "title": "Compatibilidad con su sistema",
+          "text": "Comparta fotos del controlador y una descripción de lo que necesita. La compatibilidad se define durante la evaluación.",
+          "items": [
+            "Modelo del control si lo conoce.",
+            "Descripción del ajuste requerido.",
+            "Fotos del sistema y sus componentes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Instalan sensores de lluvia?",
+          "a": "Sí, evaluamos la instalación y la compatibilidad antes de definir el trabajo."
+        },
+        {
+          "q": "¿Revisan la programación existente?",
+          "a": "Sí, revisamos los controles y valoramos ajustes según el sistema."
+        },
+        {
+          "q": "¿Qué información necesitan?",
+          "a": "Modelo, fotos, ubicación y descripción del problema, si están disponibles."
+        }
+      ],
+      "alt": "Válvula y conexiones de agua"
+    },
+    "en": {
+      "path": "/en/services/irrigation-controls-sensors/",
+      "name": "Irrigation controls and sensors",
+      "title": "Irrigation Controls & Sensors | Riego Central",
+      "description": "Irrigation controller scheduling and rain sensor installation in Costa Rica.",
+      "h1": "Irrigation controls and sensors in Costa Rica",
+      "intro": "We review controller scheduling and install rain sensors according to each project's conditions.",
+      "sections": [
+        {
+          "title": "Inspection and scheduling",
+          "text": "We assess existing controls and adjustments required by the system.",
+          "items": [
+            "Irrigation controller scheduling.",
+            "Configuration and operation checks.",
+            "Rain sensor installation subject to assessment."
+          ]
+        },
+        {
+          "title": "Compatibility with your system",
+          "text": "Share controller photos and a description of your needs. Compatibility is determined during assessment.",
+          "items": [
+            "Controller model, if known.",
+            "Description of the required adjustment.",
+            "Photos of the system and components."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you install rain sensors?",
+          "a": "Yes, we assess the installation and compatibility before defining the work."
+        },
+        {
+          "q": "Do you review existing schedules?",
+          "a": "Yes, we inspect controls and assess adjustments based on the system."
+        },
+        {
+          "q": "What information do you need?",
+          "a": "Model, photos, location and a description of the issue, if available."
+        }
+      ],
+      "alt": "Valve and water connections"
+    }
+  }
+]

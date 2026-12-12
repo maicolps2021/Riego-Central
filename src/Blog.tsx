@@ -1,6 +1,21 @@
 import { useEffect, useMemo, useState } from 'react';
+import blogArticles from './blogArticles.json';
+import servicePages from './servicePages.json';
 
 type Locale = 'es' | 'en';
+type Guide = typeof blogArticles[number];
+
+function guideMinutes(guide: Guide, locale: Locale) {
+  const t = guide[locale];
+  const words = [t.lead, ...t.sections.flatMap(s => [s.title, ...s.paragraphs, ...s.items])].join(' ').trim().split(/\s+/).length;
+  const minutes = Math.max(1, Math.ceil(words / 200));
+  return locale === 'es' ? minutes + ' min de lectura' : minutes + ' min read';
+}
+function guideWhatsapp(guide: Guide, locale: Locale) {
+  const title = guide[locale].title;
+  const message = locale === 'es' ? 'Hola, leí el artículo de Riego Central «' + title + '» y quisiera consultar por mi sistema de riego.' : 'Hello, I read the Riego Central article “' + title + '” and would like to ask about my irrigation system.';
+  return 'https://wa.me/50686310650?text=' + encodeURIComponent(message);
+}
 
 const ARTICLE_IMAGE = '/media/blog/sprinkler-watering-lawn.jpg';
 const ES_ARTICLE = '/blog/cuando-revisar-sistema-riego/';
@@ -148,15 +163,15 @@ function setLink(rel: string, href: string, hreflang?: string) {
   node.href = href;
 }
 
-function BlogHeader({ locale, article = false }: { locale: Locale; article?: boolean }) {
+function BlogHeader({ locale, article = false, guide }: { locale: Locale; article?: boolean; guide?: Guide }) {
   const t = copy[locale];
-  const currentHref = article ? t.article : t.blog;
-  const languageHref = article
+  const currentHref = guide ? guide[locale].path : article ? t.article : t.blog;
+  const languageHref = guide ? guide[locale === 'es' ? 'en' : 'es'].path : article
     ? (locale === 'es' ? EN_ARTICLE : ES_ARTICLE)
     : (locale === 'es' ? '/en/blog/' : '/blog/');
   return <header className="blog-header">
     <a className="brand" href={t.home} aria-label="Riego Central">
-      <span className="brand-logo-frame"><img className="brand-logo" src="/media/riego-central-logo.png" alt="Riego Central" /></span>
+      <span className="brand-logo-frame"><img className="brand-logo" src="/media/riego-central-logo.png" width="490" height="158" alt="Riego Central" /></span>
     </a>
     <nav aria-label={locale === 'es' ? 'Navegación principal' : 'Main navigation'}>
       <a href={`${t.home}#servicios`}>{t.navServices}</a>
@@ -168,30 +183,30 @@ function BlogHeader({ locale, article = false }: { locale: Locale; article?: boo
         <span aria-hidden="true">|</span>
         <a href={locale === 'en' ? currentHref : languageHref} className={locale === 'en' ? 'active' : ''} aria-current={locale === 'en' ? 'page' : undefined}>EN</a>
       </div>
-      <a className="nav-whatsapp" href={blogWhatsappHref(locale, article)} target="_blank" rel="noreferrer">{t.whatsapp}</a>
+      <a className="nav-whatsapp" href={guide ? guideWhatsapp(guide, locale) : blogWhatsappHref(locale, article)} target="_blank" rel="noreferrer">{t.whatsapp}</a>
     </nav>
   </header>;
 }
 
-function BlogFooter({ locale, article = false }: { locale: Locale; article?: boolean }) {
+function BlogFooter({ locale, article = false, guide }: { locale: Locale; article?: boolean; guide?: Guide }) {
   return <footer>
     <div className="footer-brand"><strong>Riego Central</strong><span>{locale === 'es' ? 'Riego, agua y servicios técnicos.' : 'Irrigation, water and technical services.'}</span></div>
     <div className="footer-links"><a href={copy[locale].home}>{copy[locale].navHome}</a><a href={copy[locale].blog}>Blog</a><a href="mailto:info@riegocentral.com">info@riegocentral.com</a></div>
-    <div className="footer-meta"><span>Costa Rica</span><a href={blogWhatsappHref(locale, article)} target="_blank" rel="noreferrer">8631-0650</a><span>© {new Date().getFullYear()}</span></div>
+    <div className="footer-meta"><span>Costa Rica</span><a href={guide ? guideWhatsapp(guide, locale) : blogWhatsappHref(locale, article)} target="_blank" rel="noreferrer">8631-0650</a><span suppressHydrationWarning>© {new Date().getFullYear()}</span></div>
   </footer>;
 }
 
-function BlogFloatingActions({ locale, article = false }: { locale: Locale; article?: boolean }) {
+function BlogFloatingActions({ locale, article = false, guide }: { locale: Locale; article?: boolean; guide?: Guide }) {
   return <div className="floating-actions" aria-label={locale === 'es' ? 'Acciones rápidas' : 'Quick actions'}>
     <a className="floating-top" href="#top" aria-label={locale === 'es' ? 'Volver al inicio' : 'Back to top'}>↑</a>
     <a
       className="floating-whatsapp blog-floating-whatsapp"
-      href={blogWhatsappHref(locale, article)}
+      href={guide ? guideWhatsapp(guide, locale) : blogWhatsappHref(locale, article)}
       target="_blank"
       rel="noreferrer"
       aria-label={locale === 'es' ? 'Contactar por WhatsApp' : 'Contact us on WhatsApp'}
     >
-      <img src="/media/whatsapp-symbol-logo.svg" alt="" aria-hidden="true" />
+      <img src="/media/whatsapp-symbol-logo.svg" width="56" height="56" alt="" aria-hidden="true" />
     </a>
   </div>;
 }
@@ -221,7 +236,7 @@ function BlogIndex({ locale }: { locale: Locale }) {
   return <main id="top" className="blog-shell">
     <BlogHeader locale={locale} />
     <section className="blog-landing-hero">
-      <div className="blog-landing-media" aria-hidden="true"><img src={ARTICLE_IMAGE} alt="" /></div>
+      <div className="blog-landing-media" aria-hidden="true"><img src={ARTICLE_IMAGE} width="1920" height="1020" alt="" fetchPriority="high" /></div>
       <div className="blog-landing-overlay" aria-hidden="true" />
       <div className="blog-measure blog-hero-content">
         <span className="eyebrow light">{t.blogEyebrow}</span>
@@ -248,6 +263,17 @@ function BlogIndex({ locale }: { locale: Locale }) {
             <a className="blog-read-link" href={t.article}>{t.read} <span aria-hidden="true">→</span></a>
           </div>
         </article>
+        {blogArticles.map(guide => {
+          const item = guide[locale];
+          return <article className="blog-card blog-extra-card" key={guide.id}>
+            <a className="blog-card-image" href={item.path}><img src={guide.image} width="1440" height="765" alt={item.alt} loading="lazy" decoding="async" /></a>
+            <div className="blog-card-copy">
+              <div className="blog-card-meta"><span>{item.category}</span><span>{guideMinutes(guide, locale)}</span></div>
+              <h2><a href={item.path}>{item.title}</a></h2><p>{item.description}</p>
+              <a className="blog-read-link" href={item.path}>{t.read} <span aria-hidden="true">→</span></a>
+            </div>
+          </article>;
+        })}
       </div>
     </section>
     <BlogFooter locale={locale} />
@@ -297,6 +323,12 @@ function Article({ locale }: { locale: Locale }) {
 
     const id = 'blog-article-schema';
     document.getElementById(id)?.remove();
+    // The direct HTML entry already includes Article JSON-LD.
+    // Only generate it for a client-only fallback without static metadata.
+    const hasStaticArticle = Array.from(document.head.querySelectorAll('script[type="application/ld+json"]')).some(node => {
+      try { return JSON.parse(node.textContent || '{}')['@type'] === 'Article'; } catch { return false; }
+    });
+    if (hasStaticArticle) return;
     const script = document.createElement('script');
     script.id = id;
     script.type = 'application/ld+json';
@@ -433,9 +465,51 @@ function Article({ locale }: { locale: Locale }) {
   </main>;
 }
 
-export default function Blog() {
-  const path = window.location.pathname;
+function CommercialGuide({ locale, guide }: { locale: Locale; guide: Guide }) {
+  const t = guide[locale];
+  const labels = copy[locale];
+  const es = locale === 'es';
+  const progress = useReadingProgress();
+  const active = useActiveSection(t.sections.map(section => section.id));
+  const minutes = guideMinutes(guide, locale);
+  const service = servicePages.find(page => page.id === guide.service)?.[locale];
+  return <main id="top" className="blog-shell article-page commercial-guide">
+    <div className="reading-progress" aria-hidden="true"><span style={{ width: progress + '%' }} /></div>
+    <BlogHeader locale={locale} guide={guide} article />
+    <article>
+      <header className="article-header blog-measure">
+        <a className="article-back" href={labels.blog}>← {labels.back}</a>
+        <span className="eyebrow">{t.category}</span><h1>{t.title}</h1>
+        <p className="article-dek">{t.description}</p>
+        <div className="article-meta"><span>Riego Central</span><span className="article-reading-time">{minutes}</span><span className="article-reading-percent">{Math.round(progress)}% {labels.progressLabel}</span></div>
+      </header>
+      <figure className="article-hero blog-measure">
+        <img src={guide.image} width="1440" height="765" alt={t.alt} fetchPriority="high" />
+        <figcaption className="blog-guide-caption">{es ? 'Imagen ilustrativa' : 'Illustrative image'}</figcaption>
+      </figure>
+      <div className="article-layout blog-measure">
+        <aside className="article-toc" aria-label={labels.toc}>
+          <div className="article-toc-heading"><strong>{labels.toc}</strong><div className="article-toc-progress"><span>{minutes}</span><span>{Math.round(progress)}% {labels.progressLabel}</span></div></div>
+          {t.sections.map(section => <a key={section.id} className={active === section.id ? 'active' : ''} aria-current={active === section.id ? 'location' : undefined} href={'#' + section.id}>{section.title}</a>)}
+        </aside>
+        <div className="article-body">
+          <p className="article-lead">{t.lead}</p>
+          {t.sections.map(section => <section key={section.id}><h2 id={section.id}>{section.title}</h2>{section.paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}{section.items.length > 0 && <ul>{section.items.map(item => <li key={item}>{item}</li>)}</ul>}</section>)}
+          {service && <div className="article-note"><strong>{es ? 'Servicio relacionado: ' : 'Related service: '}</strong><a className="blog-guide-link" href={service.path}>{service.name} ↗</a></div>}
+          <section className="article-sources" aria-labelledby="guide-sources"><h2 id="guide-sources">{es ? 'Referencias' : 'References'}</h2><p>{es ? 'Referencias técnicas generales; las condiciones de atención de Riego Central se detallan según cada solicitud.' : 'General technical references; Riego Central service conditions are explained for each request.'}</p>{guide.sources.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</section>
+        </div>
+      </div>
+      <section className="article-cta"><div className="blog-measure article-cta-inner"><div><span className="eyebrow light">Riego Central</span><h2>{t.cta}</h2><p>{labels.ctaText}</p></div><a className="button button-white" href={guideWhatsapp(guide, locale)} target="_blank" rel="noreferrer">WhatsApp</a></div></section>
+    </article>
+    <BlogFooter locale={locale} guide={guide} article /><BlogFloatingActions locale={locale} guide={guide} article />
+  </main>;
+}
+
+export default function Blog({ path }: { path: string }) {
   const locale: Locale = path.startsWith('/en/') ? 'en' : 'es';
+  const normalized = path.endsWith('/') ? path : path + '/';
+  const guide = blogArticles.find(item => item[locale].path === normalized);
+  if (guide) return <CommercialGuide locale={locale} guide={guide} />;
   const isArticle = path.includes('cuando-revisar-sistema-riego') || path.includes('when-to-inspect-irrigation-system');
   return isArticle ? <Article locale={locale} /> : <BlogIndex locale={locale} />;
 }

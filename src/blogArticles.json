@@ -1,0 +1,232 @@
+[
+  {
+    "id": "dry-season",
+    "image": "/media/services/aspersion-cesped.webp",
+    "service": "maintenance",
+    "sources": [
+      {
+        "label": "EPA WaterSense — Sprinkler Spruce-Up",
+        "url": "https://www.epa.gov/watersense/sprinkler-spruce-up"
+      },
+      {
+        "label": "EPA WaterSense — Watering Tips",
+        "url": "https://www.epa.gov/watersense/watering-tips"
+      },
+      {
+        "label": "IMN — Pronóstico regional",
+        "url": "https://www.imn.ac.cr/web/imn/reporte-pronostico-regional"
+      }
+    ],
+    "es": {
+      "path": "/blog/preparar-riego-epoca-seca/",
+      "title": "Cómo preparar su sistema de riego para la época seca en Costa Rica",
+      "description": "Una guía práctica para revisar aspersores, fugas, programación y cobertura antes de aumentar el riego durante la época seca.",
+      "category": "Mantenimiento de riego",
+      "lead": "Antes de aumentar el tiempo de riego, conviene comprobar que el sistema funcione correctamente. La preparación no consiste únicamente en regar más: también importa evitar pérdidas de agua, dirigirla hacia las plantas y adaptar los horarios al clima de la propiedad.",
+      "sections": [
+        {
+          "id": "condiciones",
+          "title": "Revise las condiciones de su propiedad",
+          "paragraphs": [
+            "Las lluvias y las necesidades de riego no son iguales en todas las regiones de Costa Rica. Consulte el pronóstico regional del Instituto Meteorológico Nacional y observe la humedad del suelo antes de modificar el programa. Un jardín que recibe lluvia no necesita necesariamente la misma programación que otro expuesto a condiciones más secas.",
+            "Considere por separado las zonas de césped, plantas ornamentales y árboles. Si una zona se seca mientras otra permanece húmeda, identifique primero la diferencia en lugar de aumentar el riego de todo el jardín."
+          ],
+          "items": []
+        },
+        {
+          "id": "prueba",
+          "title": "Pruebe cada zona por separado",
+          "paragraphs": [
+            "Active las zonas de forma individual durante una revisión visual. Compruebe que los aspersores se eleven, giren y distribuyan agua hacia las áreas correspondientes. Observe los puntos donde el agua sale del jardín o se acumula. En sistemas por goteo, revise si hay tramos que permanecen secos."
+          ],
+          "items": [
+            "Identifique cabezales dañados o desviados.",
+            "Observe posibles fugas en conexiones y válvulas.",
+            "Marque las zonas que no reciben cobertura adecuada."
+          ]
+        },
+        {
+          "id": "programacion",
+          "title": "Adapte la programación sin desperdiciar agua",
+          "paragraphs": [
+            "No existe un número de minutos adecuado para todas las propiedades. La duración debe ajustarse al suelo, la vegetación, el sistema y las condiciones meteorológicas. Evite regar innecesariamente cuando ha llovido y respete las restricciones de agua que correspondan a su comunidad.",
+            "Si se forman charcos antes de que el agua penetre en el suelo, detenga el ciclo y revise la configuración. Un sensor de lluvia compatible puede ayudar a evitar algunos ciclos innecesarios; no sustituye la revisión del sistema."
+          ],
+          "items": []
+        },
+        {
+          "id": "mantenimiento",
+          "title": "Cuándo solicitar mantenimiento preventivo",
+          "paragraphs": [
+            "Si encuentra pérdidas persistentes, zonas con poca cobertura o problemas de presión, conviene valorar una revisión técnica antes de prolongar los ciclos. Una visita permite identificar las condiciones del sistema y definir si corresponde ajustar, reparar o cotizar repuestos.",
+            "Para solicitar atención, comparta su ubicación, tipo de jardín, fotos o video de las fallas y, si lo conoce, el modelo del control. Riego Central evalúa solicitudes de mantenimiento en Costa Rica por cotización."
+          ],
+          "items": []
+        }
+      ],
+      "cta": "Solicitar mantenimiento de riego",
+      "alt": "Aspersores regando un área de césped"
+    },
+    "en": {
+      "path": "/en/blog/prepare-irrigation-dry-season/",
+      "title": "How to prepare your irrigation system for Costa Rica's dry season",
+      "description": "A practical guide to checking sprinklers, leaks, scheduling and coverage before increasing irrigation during the dry season.",
+      "category": "Irrigation maintenance",
+      "lead": "Before increasing irrigation run times, check that the system works properly. Preparation means more than watering longer: it also means avoiding water loss, directing water toward plants and adapting schedules to conditions at the property.",
+      "sections": [
+        {
+          "id": "conditions",
+          "title": "Review conditions at your property",
+          "paragraphs": [
+            "Rainfall and irrigation needs differ across Costa Rica. Consult the regional forecast from the National Meteorological Institute and observe soil moisture before changing the schedule. A garden receiving rainfall may not need the same schedule as one experiencing drier conditions.",
+            "Consider lawn areas, ornamental plants and trees separately. If one zone dries out while another remains wet, identify the difference before increasing irrigation across the entire garden."
+          ],
+          "items": []
+        },
+        {
+          "id": "test",
+          "title": "Test each zone separately",
+          "paragraphs": [
+            "Run individual zones during a visual inspection. Check that sprinkler heads rise, rotate and distribute water toward the intended areas. Look for water leaving the garden or pooling. With drip irrigation, look for sections that remain dry."
+          ],
+          "items": [
+            "Identify damaged or misdirected heads.",
+            "Look for possible leaks at connections and valves.",
+            "Mark areas with inadequate coverage."
+          ]
+        },
+        {
+          "id": "schedule",
+          "title": "Adapt the schedule without wasting water",
+          "paragraphs": [
+            "There is no single run time that suits every property. Duration depends on soil, vegetation, system and weather. Avoid unnecessary irrigation after rain and follow applicable local water restrictions.",
+            "If water pools before soaking into the soil, stop the cycle and review the settings. A compatible rain sensor may help avoid some unnecessary cycles, but it does not replace system inspection."
+          ],
+          "items": []
+        },
+        {
+          "id": "maintenance",
+          "title": "When to request preventive maintenance",
+          "paragraphs": [
+            "If you find persistent leaks, poor coverage or pressure problems, consider an inspection before extending irrigation cycles. A technical visit helps assess system conditions and determine whether adjustments, repairs or replacement parts should be quoted.",
+            "When requesting service, share your location, garden type, photos or video of the issue and controller model if known. Riego Central assesses maintenance requests in Costa Rica by quote."
+          ],
+          "items": []
+        }
+      ],
+      "cta": "Request irrigation maintenance",
+      "alt": "Sprinklers watering a lawn"
+    }
+  },
+  {
+    "id": "technical-visit",
+    "image": "/media/services/mantenimiento-revision-riego.webp",
+    "service": "maintenance",
+    "sources": [
+      {
+        "label": "EPA WaterSense — Sprinkler Spruce-Up",
+        "url": "https://www.epa.gov/watersense/sprinkler-spruce-up"
+      }
+    ],
+    "es": {
+      "path": "/blog/que-incluye-visita-tecnica-riego/",
+      "title": "¿Qué incluye una visita técnica de riego en Costa Rica?",
+      "description": "Conozca cómo se coordina una revisión de riego, qué ajustes puede incluir y cuándo se cotizan reparaciones o repuestos adicionales.",
+      "category": "Visitas técnicas",
+      "lead": "Una visita técnica permite revisar un sistema de riego existente y determinar los pasos que conviene seguir. No todos los problemas requieren sustituir componentes: a veces es posible realizar ajustes durante la revisión; en otros casos se necesita una reparación adicional.",
+      "sections": [
+        {
+          "id": "antes",
+          "title": "Antes de coordinar la visita",
+          "paragraphs": [
+            "Comparta su ubicación y una descripción del problema. Las fotografías y los videos ayudan a entender la solicitud inicial. Si se requiere una visita presencial, Riego Central informa previamente su costo y alcance antes de coordinarla."
+          ],
+          "items": [
+            "Indique si se trata de una propiedad comercial o residencial.",
+            "Explique qué zonas fallan y cuándo empezó el problema.",
+            "Comparta información del controlador, si dispone de ella."
+          ]
+        },
+        {
+          "id": "revision",
+          "title": "Qué se revisa en el sistema",
+          "paragraphs": [
+            "Según las características del sistema y el alcance acordado, el técnico observa su funcionamiento, identifica problemas visibles y evalúa los ajustes que pueden realizarse durante la visita. El diagnóstico puede requerir revisar zonas de riego, conexiones, controles y componentes afectados.",
+            "Una inspección no supone automáticamente que todos los repuestos o reparaciones estén incluidos. Si el problema requiere materiales o trabajo adicional, el técnico indicará cómo proceder."
+          ],
+          "items": []
+        },
+        {
+          "id": "costo",
+          "title": "¿El costo de la visita se aplica a una reparación?",
+          "paragraphs": [
+            "La posibilidad depende de la evaluación en sitio, del trabajo necesario y de los materiales requeridos. No se garantiza un descuento automático: el técnico indicará si es posible aplicar una parte del costo de la visita a la reparación.",
+            "Cuando correspondan trabajos o repuestos adicionales, se prepara la cotización según el alcance. Puede consultar la opción de pagar la visita directamente al técnico mediante SINPE."
+          ],
+          "items": []
+        },
+        {
+          "id": "despues",
+          "title": "Qué ocurre después de la evaluación",
+          "paragraphs": [
+            "Si es posible resolver el problema dentro del alcance de la visita, el técnico podrá realizar los ajustes correspondientes. Si se requiere otra intervención, indicará los pasos siguientes para que pueda evaluar la cotización antes de aprobar trabajos adicionales.",
+            "Solicite la revisión por WhatsApp o mediante el formulario de Riego Central. Los trabajos se realizan por cotización y cada solicitud se evalúa según su ubicación y las condiciones del proyecto."
+          ],
+          "items": []
+        }
+      ],
+      "cta": "Consultar por una visita técnica",
+      "alt": "Revisión de un aspersor en un jardín"
+    },
+    "en": {
+      "path": "/en/blog/what-irrigation-technical-visit-includes/",
+      "title": "What does an irrigation technical visit include in Costa Rica?",
+      "description": "Learn how irrigation inspections are arranged, what adjustments may be included and when additional repairs or parts are quoted.",
+      "category": "Technical visits",
+      "lead": "A technical visit helps inspect an existing irrigation system and determine the appropriate next steps. Not every issue requires replacement components: some adjustments can be made during the inspection, while other problems require additional repairs.",
+      "sections": [
+        {
+          "id": "before",
+          "title": "Before arranging the visit",
+          "paragraphs": [
+            "Share your location and a description of the problem. Photos and videos can help with the initial assessment. If an on-site visit is necessary, Riego Central explains its cost and scope before arranging it."
+          ],
+          "items": [
+            "State whether the property is commercial or residential.",
+            "Explain which zones are affected and when the issue started.",
+            "Share controller information if available."
+          ]
+        },
+        {
+          "id": "inspection",
+          "title": "What the system inspection involves",
+          "paragraphs": [
+            "Depending on the system and agreed scope, the technician observes operation, identifies visible problems and evaluates adjustments that can be made during the visit. Assessment may include irrigation zones, connections, controls and affected components.",
+            "An inspection does not automatically include every repair or replacement part. If materials or additional work are required, the technician will explain how to proceed."
+          ],
+          "items": []
+        },
+        {
+          "id": "fee",
+          "title": "Can the visit fee be applied to a repair?",
+          "paragraphs": [
+            "This depends on the on-site assessment, required work and materials. There is no guaranteed automatic deduction: the technician will explain whether part of the visit fee can be applied toward the repair.",
+            "Additional work or parts are quoted according to the required scope. You can ask about paying the technician directly using SINPE."
+          ],
+          "items": []
+        },
+        {
+          "id": "after",
+          "title": "What happens after the assessment",
+          "paragraphs": [
+            "If the issue can be resolved within the visit's scope, the technician can make the corresponding adjustments. If another intervention is necessary, the technician will explain the next steps so you can consider the quote before approving additional work.",
+            "Request an inspection via WhatsApp or the Riego Central contact form. All work is priced by quote and each request is assessed according to its location and project conditions."
+          ],
+          "items": []
+        }
+      ],
+      "cta": "Ask about a technical visit",
+      "alt": "Inspection of a sprinkler in a garden"
+    }
+  }
+]

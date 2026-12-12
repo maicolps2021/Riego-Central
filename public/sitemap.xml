@@ -2,44 +2,198 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://riegocentral.com/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/" />
   </url>
   <url>
     <loc>https://riegocentral.com/en/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/" />
   </url>
   <url>
     <loc>https://riegocentral.com/blog/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/" />
   </url>
   <url>
     <loc>https://riegocentral.com/en/blog/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/" />
   </url>
   <url>
     <loc>https://riegocentral.com/blog/cuando-revisar-sistema-riego/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/cuando-revisar-sistema-riego/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/when-to-inspect-irrigation-system/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/cuando-revisar-sistema-riego/" />
   </url>
   <url>
     <loc>https://riegocentral.com/en/blog/when-to-inspect-irrigation-system/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/cuando-revisar-sistema-riego/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/when-to-inspect-irrigation-system/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/cuando-revisar-sistema-riego/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/servicios/riego-comercial/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-comercial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/commercial-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-comercial/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/services/commercial-irrigation/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-comercial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/commercial-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-comercial/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/servicios/mantenimiento-riego/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/mantenimiento-riego/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/irrigation-maintenance/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/mantenimiento-riego/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/services/irrigation-maintenance/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/mantenimiento-riego/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/irrigation-maintenance/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/mantenimiento-riego/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/servicios/riego-residencial/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-residencial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/residential-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-residencial/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/services/residential-irrigation/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-residencial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/residential-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-residencial/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/servicios/riego-aspersion/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-aspersion/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/sprinkler-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-aspersion/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/services/sprinkler-irrigation/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-aspersion/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/sprinkler-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-aspersion/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/servicios/riego-goteo/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-goteo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/drip-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-goteo/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/services/drip-irrigation/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-goteo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/drip-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-goteo/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/servicios/sistemas-de-bombeo/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/sistemas-de-bombeo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/water-tanks-pumping/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/sistemas-de-bombeo/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/services/water-tanks-pumping/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/sistemas-de-bombeo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/water-tanks-pumping/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/sistemas-de-bombeo/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/servicios/fontaneria/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/fontaneria/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/plumbing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/fontaneria/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/services/plumbing/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/fontaneria/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/plumbing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/fontaneria/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/servicios/riego-canchas/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-canchas/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/sports-field-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-canchas/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/services/sports-field-irrigation/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/riego-canchas/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/sports-field-irrigation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/riego-canchas/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/servicios/controles-sensores-riego/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/controles-sensores-riego/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/irrigation-controls-sensors/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/controles-sensores-riego/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/services/irrigation-controls-sensors/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/servicios/controles-sensores-riego/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/services/irrigation-controls-sensors/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/servicios/controles-sensores-riego/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/blog/preparar-riego-epoca-seca/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/preparar-riego-epoca-seca/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/prepare-irrigation-dry-season/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/preparar-riego-epoca-seca/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/blog/prepare-irrigation-dry-season/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/preparar-riego-epoca-seca/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/prepare-irrigation-dry-season/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/preparar-riego-epoca-seca/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/blog/que-incluye-visita-tecnica-riego/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/que-incluye-visita-tecnica-riego/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/what-irrigation-technical-visit-includes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/que-incluye-visita-tecnica-riego/" />
+  </url>
+  <url>
+    <loc>https://riegocentral.com/en/blog/what-irrigation-technical-visit-includes/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://riegocentral.com/blog/que-incluye-visita-tecnica-riego/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://riegocentral.com/en/blog/what-irrigation-technical-visit-includes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riegocentral.com/blog/que-incluye-visita-tecnica-riego/" />
   </url>
 </urlset>

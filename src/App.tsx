@@ -1,5 +1,6 @@
 import { FormEvent, useEffect, useRef, useState } from 'react';
 import { contentByLocale, getLocaleFromPathname } from './content';
+import servicePages from './servicePages.json';
 
 type FormStatus = 'idle' | 'sending' | 'sent' | 'error';
 type ContactApiResponse = { ok?: boolean; trackingId?: string; error?: string };
@@ -33,23 +34,11 @@ function whatsappHref(message: string) {
 }
 const turnstileSiteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY;
 
-const serviceIconPaths: Record<string, string> = {
-  sprinkler: '/media/icons/service-aspersion.webp',
-  drop: '/media/icons/service-goteo.webp',
-  sensor: '/media/icons/service-controles-sensores.webp',
-  tools: '/media/icons/service-mantenimiento.webp',
-  pump: '/media/icons/service-tanques-bombeo.webp',
-  plumbing: '/media/icons/service-fontaneria.webp',
-};
-
-function ServiceIcon({ type }: { type: string }) {
-  const src = serviceIconPaths[type] ?? serviceIconPaths.plumbing;
-  return <img className="service-icon-image" src={src} alt="" aria-hidden="true" width="192" height="192" />;
-}
-
-function App() {
-  const locale = getLocaleFromPathname(window.location.pathname);
+function App({ path }: { path: string }) {
+  const locale = getLocaleFromPathname(path);
   const t = contentByLocale[locale];
+  const servicePath = (id: string) => servicePages.find(page => page.id === id)![locale].path;
+  const serviceIds: Record<string, string> = { sprinkler: 'sprinkler', drop: 'drip', sensor: 'sensor', tools: 'maintenance', pump: 'pump', pipe: 'plumbing' };
   const whatsapp = whatsappMessages[locale];
   const whatsappGeneralHref = whatsappHref(whatsapp.general);
   const whatsappQuoteHref = whatsappHref(whatsapp.quote);
@@ -175,7 +164,7 @@ function App() {
     <main id="top">
       <header className="site-header">
         <a className="brand" href={locale === 'en' ? '/en/#top' : '/#top'} aria-label="Riego Central — home">
-          <span className="brand-logo-frame"><img className="brand-logo" src="/media/riego-central-logo.png" alt="Riego Central" /></span>
+          <span className="brand-logo-frame"><img className="brand-logo" src="/media/riego-central-logo.png" width="490" height="158" alt="Riego Central" /></span>
         </a>
         <nav aria-label={locale === 'en' ? 'Main navigation' : 'Navegación principal'}>
           <a href="#servicios">{t.nav.services}</a><a href="#trabajos">{t.nav.work}</a><a href="#proceso">{t.nav.process}</a><a className="nav-blog" href={locale === 'en' ? '/en/blog/' : '/blog/'}>Blog</a>
@@ -196,21 +185,34 @@ function App() {
 
       <section className="section services-section" id="servicios">
         <div className="section-heading split-heading"><div><span className="eyebrow">{t.servicesHeading.eyebrow}</span><h2>{t.servicesHeading.title}</h2></div><p>{t.servicesHeading.text}</p></div>
-        <div className="services-grid">{t.services.map((service) => <article className="service-card" key={service.title}><div className="service-meta"><span className="service-icon"><ServiceIcon type={service.icon} /></span><span className="service-number">{service.number}</span></div><div><h3>{service.title}</h3><p>{service.text}</p></div><a href="#contacto">{t.servicesHeading.link} <span aria-hidden="true">↗</span></a></article>)}</div>
+        <div className="services-grid">{t.services.map((service) => {
+          const page = servicePages.find(item => item.id === serviceIds[service.icon])!;
+          return <article className="service-card" key={service.title}>
+            <figure className="service-card-photo">
+              <img src={page.image} width={page.width} height={page.height} alt={page[locale].alt} loading="lazy" decoding="async" />
+              <figcaption>{locale === 'es' ? 'Imagen ilustrativa' : 'Illustrative image'}</figcaption>
+            </figure>
+            <div className="service-card-body">
+              <div className="service-meta"><span className="service-number">{service.number}</span></div>
+              <div><h3><a className="service-card-link" href={page[locale].path}>{service.title}</a></h3><p>{service.text}</p></div>
+              <a className="service-card-contact" href="#contacto">{t.servicesHeading.link} <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>;
+        })}</div>
       </section>
 
-      <section className="audience-section"><div className="section-heading audience-heading"><span className="eyebrow light">{t.audienceHeading.eyebrow}</span><h2>{t.audienceHeading.title}</h2></div><div className="audience-grid">{t.audiences.map((audience, index) => <article className={`audience-card ${index === 0 ? 'featured' : ''}`} key={audience.title}><span>{audience.tag}</span><h3>{audience.title}</h3><p>{audience.text}</p></article>)}</div></section>
+      <section className="audience-section"><div className="section-heading audience-heading"><span className="eyebrow light">{t.audienceHeading.eyebrow}</span><h2>{t.audienceHeading.title}</h2></div><div className="audience-grid">{t.audiences.map((audience, index) => <article className={`audience-card ${index === 0 ? 'featured' : ''}`} key={audience.title}><span>{audience.tag}</span><h3><a href={servicePath(['commercial', 'residential', 'fields'][index])}>{audience.title}</a></h3><p>{audience.text}</p></article>)}</div></section>
 
       <section className="section work-section" id="trabajos">
         <div className="section-heading work-heading"><div><span className="eyebrow">{t.work.eyebrow}</span><h2>{t.work.title}</h2><p className="work-subtitle">{t.work.text}</p></div></div>
         <div className="work-grid">{[
           { kind: 'image', src: '/media/riego-aspersion-1.jpg', cls: 'work-item work-wide', width: 960, height: 1280 },
-          { kind: 'image', src: '/media/riego-goteo-1.jpg', cls: 'work-item work-tall', width: 960, height: 1280 },
+          { kind: 'image', src: '/media/services/goteo-instalacion.webp', cls: 'work-item work-tall', width: 1440, height: 765 },
           { kind: 'image', src: '/media/control-riego-1.jpg', cls: 'work-item', width: 1280, height: 960 },
           { kind: 'image', src: '/media/instalacion-riego-1.jpg', cls: 'work-item', width: 960, height: 1280 },
-          { kind: 'image', src: '/media/riego-aspersion-2.jpg', cls: 'work-item work-wide secondary-wide', width: 960, height: 1280 },
-          { kind: 'image', src: '/media/trabajo-reciente-1.webp', cls: 'work-item', width: 960, height: 1280 },
-          { kind: 'image', src: '/media/trabajo-reciente-2.webp', cls: 'work-item', width: 960, height: 1280 },
+          { kind: 'image', src: '/media/services/mantenimiento-revision-riego.webp', cls: 'work-item work-wide secondary-wide', width: 1440, height: 765 },
+          { kind: 'image', src: '/media/services/bombeo-tanque-presion.webp', cls: 'work-item', width: 1440, height: 765 },
+          { kind: 'image', src: '/media/services/riego-canchas-cobertura.webp', cls: 'work-item', width: 1440, height: 765 },
           { kind: 'video', src: '/media/trabajo-reciente-video.mp4', cls: 'work-item work-video', width: 1024, height: 576 },
         ].map((item, i) => {
           const [strong, span] = t.work.captions[i].split('|');
@@ -220,7 +222,7 @@ function App() {
       </section>
 
       <section className="process-section" id="proceso">
-        <div className="process-visual"><video controls muted playsInline preload="metadata" poster="/media/instalacion-riego-1.jpg"><source src="/media/proceso-instalacion.mp4" type="video/mp4" /></video><span>{t.process.media}</span></div>
+        <div className="process-visual"><video controls muted playsInline preload="none" poster="/media/instalacion-riego-1.jpg"><source src="/media/proceso-instalacion.mp4" type="video/mp4" /></video><span>{t.process.media}</span></div>
         <div className="process-content"><span className="eyebrow light">{t.process.eyebrow}</span><h2>{t.process.title}</h2><div className="process-list">{t.process.steps.map((step) => <article key={step.number}><span>{step.number}</span><div><h3>{step.title}</h3><p>{step.text}</p></div></article>)}</div>
         </div>
       </section>
@@ -230,7 +232,7 @@ function App() {
       <section className="faq-section" id="preguntas-frecuentes" aria-labelledby="faq-title"><div className="section-heading faq-heading"><span className="eyebrow">{t.faq.eyebrow}</span><h2 id="faq-title">{t.faq.title}</h2></div><div className="faq-list">{t.faq.items.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div></section>
 
       <section className="contact-section" id="contacto"><div className="contact-copy"><span className="eyebrow">{t.contact.eyebrow}</span><h2>{t.contact.title}</h2><p>{t.contact.text}</p><div className="contact-channels"><a className="direct-contact" href={whatsappContactHref} target="_blank" rel="noreferrer"><span>{t.contact.direct}</span><strong>WhatsApp 8631-0650</strong></a><a className="direct-contact" href="mailto:info@riegocentral.com"><span>{t.contact.emailLabel}</span><strong>info@riegocentral.com</strong></a></div></div>
-        <form className="contact-form" onSubmit={handleSubmit}><div className="form-grid"><label>{t.contact.name}<input name="name" type="text" autoComplete="name" required maxLength={100} /></label><label>{t.contact.phone}<input name="phone" type="tel" autoComplete="tel" required maxLength={30} /></label><label>{t.contact.email}<input name="email" type="email" autoComplete="email" required maxLength={160} /></label><label>{t.contact.service}<select name="service" required defaultValue=""><option value="" disabled>{t.contact.select}</option>{t.contact.options.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label></div>
+        <form className="contact-form" method="post" action="/api/contact" onSubmit={handleSubmit}><div className="form-grid"><label>{t.contact.name}<input name="name" type="text" autoComplete="name" required maxLength={100} /></label><label>{t.contact.phone}<input name="phone" type="tel" autoComplete="tel" required maxLength={30} /></label><label>{t.contact.email}<input name="email" type="email" autoComplete="email" required maxLength={160} /></label><label>{t.contact.service}<select name="service" required defaultValue=""><option value="" disabled>{t.contact.select}</option>{t.contact.options.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label></div>
           <label>{t.contact.location}<input name="location" type="text" required maxLength={160} placeholder={t.contact.locationPlaceholder} /></label><label>{t.contact.message}<textarea name="message" rows={5} required maxLength={2000} /></label>
           <div className="turnstile-wrap" aria-label="Anti-spam verification">{turnstileSiteKey ? <div ref={turnstileContainerRef} /> : <p className="turnstile-config-error">{t.contact.turnstileMissing}</p>}</div>
           <label className="privacy-consent"><input name="privacyConsent" type="checkbox" required /><span>{t.contact.privacyPrefix} <a href={privacyHref} target="_blank" rel="noreferrer">{t.contact.privacyLink}</a> {t.contact.privacySuffix}</span></label>
@@ -242,8 +244,8 @@ function App() {
 
       {lightbox && <div className="gallery-lightbox-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) closeLightbox(); }}><section className="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="gallery-lightbox-title"><button ref={galleryCloseButtonRef} className="gallery-lightbox-close" type="button" onClick={closeLightbox} aria-label={locale === 'en' ? 'Close image' : 'Cerrar imagen'}>×</button><img src={lightbox.src} alt={lightbox.alt} /><div className="gallery-lightbox-copy"><h2 id="gallery-lightbox-title">{lightbox.title}</h2><p>{lightbox.meta}</p></div></section></div>}
 
-      <footer><div className="footer-brand"><strong>Riego Central</strong><span>{t.footer.tagline}</span></div><div className="footer-links"><a href={locale === 'en' ? '/en/blog/' : '/blog/'}>Blog</a><a href={privacyHref}>{t.footer.privacy}</a><a href={termsHref}>{t.footer.terms}</a><a href={complaintsHref}>{t.footer.complaints}</a><a href="mailto:info@riegocentral.com">info@riegocentral.com</a></div><div className="footer-meta"><span>Costa Rica</span><a href={whatsappGeneralHref} target="_blank" rel="noreferrer">8631-0650</a><span>© {new Date().getFullYear()}</span></div></footer>
-      <div className="floating-actions" aria-label={t.footer.quickAria}><a className="floating-top" href="#top" aria-label={t.footer.topAria}>↑</a><a className="floating-whatsapp blog-floating-whatsapp" href={whatsappGeneralHref} target="_blank" rel="noreferrer" aria-label={t.footer.whatsappAria}><img src="/media/whatsapp-symbol-logo.svg" alt="" aria-hidden="true" /></a></div>
+      <footer><div className="footer-brand"><strong>Riego Central</strong><span>{t.footer.tagline}</span></div><div className="footer-links"><a href={locale === 'en' ? '/en/blog/' : '/blog/'}>Blog</a><a href={privacyHref}>{t.footer.privacy}</a><a href={termsHref}>{t.footer.terms}</a><a href={complaintsHref}>{t.footer.complaints}</a><a href="mailto:info@riegocentral.com">info@riegocentral.com</a></div><div className="footer-meta"><span>Costa Rica</span><a href={whatsappGeneralHref} target="_blank" rel="noreferrer">8631-0650</a><span suppressHydrationWarning>© {new Date().getFullYear()}</span></div></footer>
+      <div className="floating-actions" aria-label={t.footer.quickAria}><a className="floating-top" href="#top" aria-label={t.footer.topAria}>↑</a><a className="floating-whatsapp blog-floating-whatsapp" href={whatsappGeneralHref} target="_blank" rel="noreferrer" aria-label={t.footer.whatsappAria}><img src="/media/whatsapp-symbol-logo.svg" width="56" height="56" alt="" aria-hidden="true" /></a></div>
     </main>
   );
 }
