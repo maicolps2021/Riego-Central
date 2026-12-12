@@ -1558,3 +1558,47 @@ footer {
   .service-card { transition:none; }
   .service-card:hover { transform:none; }
 }
+
+/* Standalone post-service survey. */
+.survey-page { min-height:100vh; padding:24px 16px 44px; background:#edf1eb; color:#20312d; }
+.survey-header { max-width:680px; margin:0 auto 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.survey-header img { width:170px; height:auto; }
+.survey-header nav { display:flex; gap:12px; font-weight:700; }
+.survey-header [aria-current] { text-decoration:underline; text-underline-offset:4px; }
+.survey-panel { max-width:680px; margin:auto; background:white; border:1px solid #d6e0d8; border-radius:18px; overflow:hidden; }
+.survey-intro { background:#143d35; color:white; padding:clamp(24px,5vw,38px); }
+.survey-intro h1 { font-size:clamp(1.85rem,5vw,2.75rem); line-height:1.12; margin:14px 0; color:white; }
+.survey-intro p { color:#e0e9e4; line-height:1.6; margin:0; }
+.survey-body { display:flex; flex-direction:column; padding:clamp(20px,5vw,36px); gap:18px; }
+.survey-body fieldset { border:0; min-width:0; margin:0; padding:0; }
+.survey-body > fieldset { display:flex; flex-direction:column; gap:22px; }
+.survey-body legend,.survey-field { font-weight:700; }
+.survey-field { display:grid; gap:8px; }
+.survey-field input,.survey-field select,.survey-field textarea { width:100%; max-width:100%; border:1px solid #a8b9ae; border-radius:9px; padding:12px; font:inherit; font-weight:400; color:#20312d; background:#fff; }
+.survey-radio { display:flex; align-items:flex-start; gap:10px; margin-top:9px; font-weight:400; line-height:1.5; cursor:pointer; }
+.survey-radio input { flex:0 0 auto; margin-top:5px; accent-color:#205d47; }
+.survey-radio a,.survey-back { text-decoration:underline; color:#205d47; }
+.survey-stars { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px; margin-top:12px; }
+.survey-stars label { cursor:pointer; display:flex; flex-direction:column; align-items:center; border:1px solid #c6d3c9; border-radius:10px; padding:10px 2px; background:#fff; }
+.survey-stars label.chosen { background:#e4efdd; color:#205d47; }
+.survey-stars label span:first-of-type { font-size:1.6rem; }
+.survey-stars input { accent-color:#205d47; }
+.survey-scale { display:flex; justify-content:space-between; gap:10px; margin-top:8px; }
+.survey-review { padding:22px clamp(20px,5vw,36px); background:#f4f7f2; border-top:1px solid #d6e0d8; }
+.survey-review .button { border:1px solid #205d47; color:#205d47; white-space:normal; }
+.survey-verification { min-height:65px; max-width:100%; }
+.survey-body .button { width:100%; white-space:normal; }
+.survey-body button:disabled { opacity:.55; cursor:not-allowed; }
+.survey-error { color:#8e2525; }
+.survey-back { display:block; text-align:center; margin:24px auto 0; }
+.survey-page :focus-visible { outline:3px solid #28714c; outline-offset:3px; }
+
+/* Override the home contact form's global input and navigation rules locally. */
+.survey-header nav > a:not(.nav-whatsapp) { display:inline-block; padding:8px 5px; }
+.survey-body label { margin-bottom:0; font-size:.9rem; }
+.survey-radio input[type="radio"],.survey-radio input[type="checkbox"] { width:18px; height:18px; min-height:0; padding:0; margin:3px 0 0; flex:0 0 18px; }
+.survey-stars label { position:relative; gap:5px; min-height:68px; justify-content:center; }
+.survey-stars input[type="radio"] { position:absolute; width:1px; height:1px; min-height:0; padding:0; margin:0; opacity:0; }
+.survey-stars label:focus-within { outline:3px solid #28714c; outline-offset:2px; }
+.survey-stars label.chosen span:first-of-type { color:#b08021; }
+.survey-radio span { min-width:0; overflow-wrap:break-word; }
