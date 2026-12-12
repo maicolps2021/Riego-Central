@@ -135,6 +135,10 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
     return json({ ok: false, error: 'Solicitud inválida.' }, 400);
   }
 
+  if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
+    return json({ ok: false, error: 'Solicitud inválida.' }, 400);
+  }
+
   if (clean(payload.company, 200)) {
     return json({ ok: true });
   }

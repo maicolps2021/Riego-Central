@@ -1,7 +1,12 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import servicePages from './src/servicePages.json';
+import blogArticles from './src/blogArticles.json';
+
+const serviceRoutes = Object.fromEntries([...servicePages, ...blogArticles].flatMap(page => [page.es.path, page.en.path].map(path => [path, path + 'index.html'])));
 
 const directRoutes = {
+  ...serviceRoutes,
   '/privacidad/': '/privacidad/index.html',
   '/terminos/': '/terminos/index.html',
   '/reclamos/': '/reclamos/index.html',
@@ -23,8 +28,9 @@ export default defineConfig({
       configureServer(server) {
         server.middlewares.use((req, _res, next) => {
           const request = req as unknown as { url?: string };
-          if (request.url && request.url in directRoutes) {
-            request.url = directRoutes[request.url as keyof typeof directRoutes];
+          const [pathname, query] = (request.url ?? '').split('?');
+          if (pathname in directRoutes) {
+            request.url = directRoutes[pathname as keyof typeof directRoutes] + (query ? '?' + query : '');
           }
           next();
         });
@@ -34,6 +40,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        ...Object.fromEntries(Object.entries(serviceRoutes).map(([path, file]) => [path.replace(/^\/|\/$/g, '').replaceAll('/', '-'), new URL('.' + file, import.meta.url).pathname])),
         main: new URL('./index.html', import.meta.url).pathname,
         en: new URL('./en/index.html', import.meta.url).pathname,
         blog: new URL('./blog/index.html', import.meta.url).pathname,

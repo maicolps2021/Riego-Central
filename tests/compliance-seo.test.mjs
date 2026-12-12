@@ -285,7 +285,7 @@ test('search favicon has a square PNG fallback and mobile language switch remain
   assert.doesNotMatch(styles, /nav\s+a:not\(\.nav-whatsapp\)\s*\{\s*display:\s*none;\s*\}/);
 });
 
-test('real project media keeps the original gallery layout, adds recent work, and places video in the open grid cell', () => {
+test('gallery retains real project media and video, replacing repeated stills with labelled examples', () => {
   for (const path of [
     'public/media/trabajo-reciente-1.webp',
     'public/media/trabajo-reciente-2.webp',
@@ -300,7 +300,11 @@ test('real project media keeps the original gallery layout, adds recent work, an
   assert.match(app, /preload="none"/);
   assert.match(app, /trabajo-reciente-video\.mp4/);
   assert.match(app, /trabajo-reciente-1\.webp/);
-  assert.match(app, /trabajo-reciente-2\.webp/);
+  assert.doesNotMatch(app, /src: '\/media\/trabajo-reciente-[12]\.webp'/);
+  for (const image of ['goteo-instalacion','mantenimiento-revision-riego','bombeo-tanque-presion','riego-canchas-cobertura']) {
+    assert.ok(app.includes('/media/services/'+image+'.webp'));
+    assert.ok(fs.existsSync(new URL('../public/media/services/'+image+'.webp', import.meta.url)));
+  }
   assert.match(app, /cls: 'work-item work-video'/);
   assert.doesNotMatch(app, /cls: 'work-item work-wide work-video'/);
 

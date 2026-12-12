@@ -68,8 +68,8 @@ export const contentByLocale: Record<Locale, Content> = {
       { tag: 'Proyectos especiales', title: 'Canchas e instalaciones', text: 'Riego para canchas de fútbol, invernaderos y proyectos que requieren una solución particular.' },
     ],
     work: {
-      eyebrow: 'Trabajos reales', title: 'Conozca algunos de nuestros trabajos.', text: 'Instalaciones reales de riego, controles, tuberías y sistemas en funcionamiento.',
-      captions: ['Riego por aspersión|Áreas verdes', 'Riego por goteo|Instalación', 'Control de riego|Controles y sensores', 'Instalación|Tubería y componentes', 'Sistema funcionando|Aspersión', 'Trabajo reciente|Material real del proyecto', 'Trabajo reciente|Ejecución en sitio', 'Video de proyecto|Trabajo real'],
+      eyebrow: 'Riego en la práctica', title: 'Trabajos y soluciones de riego.', text: 'Conozca instalaciones y trabajos reales de Riego Central, junto con imágenes ilustrativas de los servicios que ofrecemos.',
+      captions: ['Riego por aspersión|Trabajo real', 'Riego por goteo|Imagen ilustrativa', 'Control de riego|Trabajo real', 'Instalación|Trabajo real', 'Mantenimiento de riego|Imagen ilustrativa', 'Tanques y bombeo|Imagen ilustrativa', 'Riego para canchas|Imagen ilustrativa', 'Video de proyecto|Trabajo real'],
     },
     process: {
       media: 'Material real de instalación', eyebrow: 'Cómo trabajamos', title: 'Un proceso sencillo, desde la consulta hasta el trabajo.',
@@ -148,8 +148,8 @@ export const contentByLocale: Record<Locale, Content> = {
       { tag: 'Special projects', title: 'Fields and installations', text: 'Irrigation for soccer fields, greenhouses and projects that require a specific solution.' },
     ],
     work: {
-      eyebrow: 'Real projects', title: 'See some of our work.', text: 'Real irrigation installations, controls, piping and operating systems.',
-      captions: ['Sprinkler irrigation|Green areas', 'Drip irrigation|Installation', 'Irrigation control|Controls and sensors', 'Installation|Piping and components', 'System in operation|Sprinklers', 'Recent work|Real project material', 'Recent work|On-site execution', 'Project video|Real work'],
+      eyebrow: 'Irrigation in practice', title: 'Our work and irrigation solutions.', text: 'Explore real Riego Central installations and projects, alongside illustrative images of our services.',
+      captions: ['Sprinkler irrigation|Real work', 'Drip irrigation|Illustrative image', 'Irrigation control|Real work', 'Installation|Real work', 'Irrigation maintenance|Illustrative image', 'Water tanks and pumping|Illustrative image', 'Sports field irrigation|Illustrative image', 'Project video|Real work'],
     },
     process: {
       media: 'Real installation footage', eyebrow: 'How we work', title: 'A simple process, from your inquiry to the work.',
