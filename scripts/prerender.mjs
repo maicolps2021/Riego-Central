@@ -5,6 +5,7 @@ import { render } from '../.prerender/entry-server.js';
 const servicePages = JSON.parse(await readFile('src/servicePages.json', 'utf8'));
 const guides = JSON.parse(await readFile('src/blogArticles.json', 'utf8'));
 const routes = [
+  '/encuesta/', '/en/survey/',
   ...guides.flatMap(guide => [guide.es.path, guide.en.path]),
   ...servicePages.flatMap(page => [page.es.path, page.en.path]),
   '/',

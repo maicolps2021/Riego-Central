@@ -7,6 +7,8 @@ const serviceRoutes = Object.fromEntries([...servicePages, ...blogArticles].flat
 
 const directRoutes = {
   ...serviceRoutes,
+  '/encuesta/': '/encuesta/index.html',
+  '/en/survey/': '/en/survey/index.html',
   '/privacidad/': '/privacidad/index.html',
   '/terminos/': '/terminos/index.html',
   '/reclamos/': '/reclamos/index.html',
@@ -41,6 +43,8 @@ export default defineConfig({
     rollupOptions: {
       input: {
         ...Object.fromEntries(Object.entries(serviceRoutes).map(([path, file]) => [path.replace(/^\/|\/$/g, '').replaceAll('/', '-'), new URL('.' + file, import.meta.url).pathname])),
+        survey: new URL('./encuesta/index.html', import.meta.url).pathname,
+        enSurvey: new URL('./en/survey/index.html', import.meta.url).pathname,
         main: new URL('./index.html', import.meta.url).pathname,
         en: new URL('./en/index.html', import.meta.url).pathname,
         blog: new URL('./blog/index.html', import.meta.url).pathname,
